@@ -1,0 +1,6 @@
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.ppk
