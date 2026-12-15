@@ -1,0 +1,129 @@
+{
+  "rankingOrder": [
+    {
+      "field": "score",
+      "direction": "desc"
+    },
+    {
+      "field": "playerId",
+      "direction": "asc"
+    }
+  ],
+  "initialPlayers": [
+    {
+      "playerId": "TST001",
+      "playerName": "Test Player 01",
+      "score": 120,
+      "updatedAt": 1797318001000,
+      "updateId": "week02-fixture-001"
+    },
+    {
+      "playerId": "TST002",
+      "playerName": "Test Player 02",
+      "score": 110,
+      "updatedAt": 1797318002000,
+      "updateId": "week02-fixture-002"
+    },
+    {
+      "playerId": "TST003",
+      "playerName": "Test Player 03",
+      "score": 100,
+      "updatedAt": 1797318003000,
+      "updateId": "week02-fixture-003"
+    },
+    {
+      "playerId": "TST004",
+      "playerName": "Test Player 04",
+      "score": 90,
+      "updatedAt": 1797318004000,
+      "updateId": "week02-fixture-004"
+    },
+    {
+      "playerId": "TST005",
+      "playerName": "Test Player 05",
+      "score": 80,
+      "updatedAt": 1797318005000,
+      "updateId": "week02-fixture-005"
+    },
+    {
+      "playerId": "TST006",
+      "playerName": "Test Player 06",
+      "score": 70,
+      "updatedAt": 1797318006000,
+      "updateId": "week02-fixture-006"
+    },
+    {
+      "playerId": "TST007",
+      "playerName": "Test Player 07",
+      "score": 60,
+      "updatedAt": 1797318007000,
+      "updateId": "week02-fixture-007"
+    },
+    {
+      "playerId": "TST008",
+      "playerName": "Test Player 08",
+      "score": 50,
+      "updatedAt": 1797318008000,
+      "updateId": "week02-fixture-008"
+    },
+    {
+      "playerId": "TST009",
+      "playerName": "Test Player 09",
+      "score": 40,
+      "updatedAt": 1797318009000,
+      "updateId": "week02-fixture-009"
+    },
+    {
+      "playerId": "TST010",
+      "playerName": "Test Player 10",
+      "score": 30,
+      "updatedAt": 1797318010000,
+      "updateId": "week02-fixture-010"
+    },
+    {
+      "playerId": "TST011",
+      "playerName": "Test Player 11",
+      "score": 30,
+      "updatedAt": 1797318011000,
+      "updateId": "week02-fixture-011"
+    },
+    {
+      "playerId": "TST012",
+      "playerName": "Test Player 12",
+      "score": 10,
+      "updatedAt": 1797318012000,
+      "updateId": "week02-fixture-012"
+    }
+  ],
+  "expectedInitialTop10": [
+    "TST001",
+    "TST002",
+    "TST003",
+    "TST004",
+    "TST005",
+    "TST006",
+    "TST007",
+    "TST008",
+    "TST009",
+    "TST010"
+  ],
+  "scoreUpdate": {
+    "playerId": "TST012",
+    "playerName": "Test Player 12",
+    "score": 125,
+    "updatedAt": 1797318013000,
+    "updateId": "week02-fixture-012-promote"
+  },
+  "expectedTop10AfterUpdate": [
+    "TST012",
+    "TST001",
+    "TST002",
+    "TST003",
+    "TST004",
+    "TST005",
+    "TST006",
+    "TST007",
+    "TST008",
+    "TST009"
+  ]
+}
