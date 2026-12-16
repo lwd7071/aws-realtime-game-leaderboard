@@ -1,0 +1,62 @@
+{
+  "testedAtUtc": "2026-12-16T06:48:21+00:00",
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "bucket": "game-leaderboard-24110176-1796831731",
+  "key": "week-02/top10.html",
+  "websiteOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+  "blockPublicAccess": {
+    "BlockPublicAcls": true,
+    "IgnorePublicAcls": true,
+    "BlockPublicPolicy": true,
+    "RestrictPublicBuckets": true
+  },
+  "bucketPolicy": {
+    "status": "NoSuchBucketPolicy",
+    "IsPublic": false
+  },
+  "object": {
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 6644,
+    "encryption": "AES256",
+    "sha256": "4c2bb3ae02efd12c9603dbdd0c0d97ab2924390d7c088e2a636759f0dfddaff1"
+  },
+  "anonymousGetStatus": 403,
+  "presignedGet": {
+    "status": 200,
+    "expirationSeconds": 300,
+    "sha256Matches": true
+  },
+  "api": {
+    "id": "qvfmadnwk3",
+    "url": "https://qvfmadnwk3.execute-api.us-east-1.amazonaws.com/leaderboard",
+    "corsConfiguration": {
+      "AllowMethods": [
+        "GET"
+      ],
+      "AllowOrigins": [
+        "http://127.0.0.1:8765",
+        "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com"
+      ]
+    },
+    "allowedOrigin": {
+      "httpStatus": 200,
+      "accessControlAllowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+      "players": 10
+    },
+    "unapprovedOrigin": {
+      "httpStatus": 200,
+      "accessControlAllowOrigin": null
+    },
+    "preflight": {
+      "httpStatus": 204,
+      "accessControlAllowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+      "accessControlAllowMethods": "GET"
+    }
+  },
+  "reservedConcurrency": {
+    "get-leaderboard": 4,
+    "update-leaderboard": 1,
+    "total": 5
+  }
+}
