@@ -1,0 +1,490 @@
+{
+  "scope": "AWS Learner Lab, Scores -> DynamoDB Streams -> update-leaderboard -> Leaderboard -> GET /leaderboard -> S3 top10-load-test.html",
+  "measurement": {
+    "timeoutMs": 30000,
+    "p95Method": "Nearest rank on samples received by the deadline",
+    "start": "CloudShell timestamp immediately before the DynamoDB write request",
+    "end": "Browser timestamp when the S3 page rendered and detected the sample updateId",
+    "writeWindow": "60 seconds by monotonic clock in the load runner. Counts require a successful DynamoDB response before the deadline.",
+    "sampleScope": "Only designated Top 10 probe updates. Failed or unsent probes are reported separately. The AWS and browser clocks were not independently calibrated."
+  },
+  "individualRequests": {
+    "runId": "71cb25eb8624",
+    "accountId": "992382616879",
+    "region": "us-east-1",
+    "startedAtUtc": "2026-12-16T06:33:52.224055+00:00",
+    "windowStartedAtMs": 1797402832224,
+    "windowSeconds": 60,
+    "configuredPlayers": 1000,
+    "scheduled": 1100,
+    "attempted": 654,
+    "successful": 654,
+    "successfulWithin60Seconds": 590,
+    "successfulAfter60Seconds": 64,
+    "failed": 0,
+    "notSent": 446,
+    "errorsByCode": {},
+    "playersWithSuccessfulWrites": 654,
+    "elapsedSeconds": 67.746,
+    "method": "UpdateItem",
+    "command": "python3 -u \"$lb/run_week2_full_load.py\" --output \"$lb/scores-run.json\"",
+    "probeSummary": {
+      "planned": 20,
+      "successfulWrites": 12,
+      "receivedBeforeTimeout": 12,
+      "timeouts": 0,
+      "notSent": 8,
+      "failedWrites": 0,
+      "p95Ms": 15630,
+      "minMs": 1582,
+      "maxMs": 15630
+    },
+    "probes": [
+      {
+        "playerId": "W2-CUONG-SIM-0981",
+        "updateId": "load-w2-probe-71cb25eb8624-01",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402833696,
+        "writeAcknowledgedAtMs": 1797402833702,
+        "websiteDetectedAtMs": 1797402835339,
+        "latencyMs": 1643,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0982",
+        "updateId": "load-w2-probe-71cb25eb8624-02",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402836696,
+        "writeAcknowledgedAtMs": 1797402836704,
+        "websiteDetectedAtMs": 1797402838461,
+        "latencyMs": 1765,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0983",
+        "updateId": "load-w2-probe-71cb25eb8624-03",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402839696,
+        "writeAcknowledgedAtMs": 1797402839704,
+        "websiteDetectedAtMs": 1797402841986,
+        "latencyMs": 2290,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0984",
+        "updateId": "load-w2-probe-71cb25eb8624-04",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402842696,
+        "writeAcknowledgedAtMs": 1797402842702,
+        "websiteDetectedAtMs": 1797402844296,
+        "latencyMs": 1600,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0985",
+        "updateId": "load-w2-probe-71cb25eb8624-05",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402845696,
+        "writeAcknowledgedAtMs": 1797402845701,
+        "websiteDetectedAtMs": 1797402847366,
+        "latencyMs": 1670,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0986",
+        "updateId": "load-w2-probe-71cb25eb8624-06",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402848696,
+        "writeAcknowledgedAtMs": 1797402848705,
+        "websiteDetectedAtMs": 1797402850278,
+        "latencyMs": 1582,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0987",
+        "updateId": "load-w2-probe-71cb25eb8624-07",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402851696,
+        "writeAcknowledgedAtMs": 1797402851702,
+        "websiteDetectedAtMs": 1797402853363,
+        "latencyMs": 1667,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0988",
+        "updateId": "load-w2-probe-71cb25eb8624-08",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402854696,
+        "writeAcknowledgedAtMs": 1797402854701,
+        "websiteDetectedAtMs": 1797402856351,
+        "latencyMs": 1655,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0989",
+        "updateId": "load-w2-probe-71cb25eb8624-09",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402857697,
+        "writeAcknowledgedAtMs": 1797402867352,
+        "websiteDetectedAtMs": 1797402869339,
+        "latencyMs": 11642,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0990",
+        "updateId": "load-w2-probe-71cb25eb8624-10",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402864304,
+        "writeAcknowledgedAtMs": 1797402877546,
+        "websiteDetectedAtMs": 1797402879265,
+        "latencyMs": 14961,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0991",
+        "updateId": "load-w2-probe-71cb25eb8624-11",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402874493,
+        "writeAcknowledgedAtMs": 1797402887722,
+        "websiteDetectedAtMs": 1797402890123,
+        "latencyMs": 15630,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0992",
+        "updateId": "load-w2-probe-71cb25eb8624-12",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797402884684,
+        "writeAcknowledgedAtMs": 1797402897902,
+        "websiteDetectedAtMs": 1797402899416,
+        "latencyMs": 14732,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0993",
+        "updateId": "load-w2-probe-71cb25eb8624-13",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0994",
+        "updateId": "load-w2-probe-71cb25eb8624-14",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0995",
+        "updateId": "load-w2-probe-71cb25eb8624-15",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0996",
+        "updateId": "load-w2-probe-71cb25eb8624-16",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0997",
+        "updateId": "load-w2-probe-71cb25eb8624-17",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0998",
+        "updateId": "load-w2-probe-71cb25eb8624-18",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0999",
+        "updateId": "load-w2-probe-71cb25eb8624-19",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-1000",
+        "updateId": "load-w2-probe-71cb25eb8624-20",
+        "writeStatus": "not-sent",
+        "writeStartedAtMs": null,
+        "writeAcknowledgedAtMs": null,
+        "websiteDetectedAtMs": null,
+        "latencyMs": null,
+        "status": "not-sent"
+      }
+    ]
+  },
+  "groupedTransactions": {
+    "runId": "1ff7bbc2021b",
+    "accountId": "992382616879",
+    "region": "us-east-1",
+    "table": "Scores",
+    "method": "TransactWriteItems",
+    "transactionsScheduled": 110,
+    "updatesPerTransaction": 10,
+    "startedAtUtc": "2026-12-16T06:37:57.315283+00:00",
+    "windowStartedAtMs": 1797403077315,
+    "windowSeconds": 60,
+    "sendScheduleSeconds": 58,
+    "configuredPlayers": 1000,
+    "scheduled": 1100,
+    "attempted": 1100,
+    "successful": 1100,
+    "successfulWithin60Seconds": 1100,
+    "successfulAfter60Seconds": 0,
+    "failed": 0,
+    "notSent": 0,
+    "errorsByCode": {},
+    "playersWithSuccessfulWrites": 1000,
+    "elapsedSeconds": 57.504,
+    "mapping": {
+      "State": "Enabled",
+      "Result": "OK",
+      "BatchSize": 10,
+      "BatchingWindow": 1,
+      "Parallelization": 1
+    },
+    "command": "python3 -u \"$lb/grouped-load.py\" --output \"$lb/grouped-run.json\"",
+    "probeSummary": {
+      "planned": 20,
+      "successfulWrites": 20,
+      "receivedBeforeTimeout": 20,
+      "timeouts": 0,
+      "notSent": 0,
+      "failedWrites": 0,
+      "p95Ms": 2223,
+      "minMs": 1302,
+      "maxMs": 2295
+    },
+    "probes": [
+      {
+        "playerId": "W2-CUONG-SIM-0981",
+        "updateId": "load-w2-probe-1ff7bbc2021b-01",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403078369,
+        "writeAcknowledgedAtMs": 1797403078406,
+        "websiteDetectedAtMs": 1797403080269,
+        "latencyMs": 1900,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0982",
+        "updateId": "load-w2-probe-1ff7bbc2021b-02",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403081533,
+        "writeAcknowledgedAtMs": 1797403081569,
+        "websiteDetectedAtMs": 1797403083299,
+        "latencyMs": 1766,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0983",
+        "updateId": "load-w2-probe-1ff7bbc2021b-03",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403084169,
+        "writeAcknowledgedAtMs": 1797403084202,
+        "websiteDetectedAtMs": 1797403086367,
+        "latencyMs": 2198,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0984",
+        "updateId": "load-w2-probe-1ff7bbc2021b-04",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403087333,
+        "writeAcknowledgedAtMs": 1797403087367,
+        "websiteDetectedAtMs": 1797403089287,
+        "latencyMs": 1954,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0985",
+        "updateId": "load-w2-probe-1ff7bbc2021b-05",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403089970,
+        "writeAcknowledgedAtMs": 1797403090004,
+        "websiteDetectedAtMs": 1797403091303,
+        "latencyMs": 1333,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0986",
+        "updateId": "load-w2-probe-1ff7bbc2021b-06",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403093133,
+        "writeAcknowledgedAtMs": 1797403093166,
+        "websiteDetectedAtMs": 1797403095334,
+        "latencyMs": 2201,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0987",
+        "updateId": "load-w2-probe-1ff7bbc2021b-07",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403095770,
+        "writeAcknowledgedAtMs": 1797403095803,
+        "websiteDetectedAtMs": 1797403097303,
+        "latencyMs": 1533,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0988",
+        "updateId": "load-w2-probe-1ff7bbc2021b-08",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403098933,
+        "writeAcknowledgedAtMs": 1797403098965,
+        "websiteDetectedAtMs": 1797403100305,
+        "latencyMs": 1372,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0989",
+        "updateId": "load-w2-probe-1ff7bbc2021b-09",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403101569,
+        "writeAcknowledgedAtMs": 1797403101603,
+        "websiteDetectedAtMs": 1797403103682,
+        "latencyMs": 2113,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0990",
+        "updateId": "load-w2-probe-1ff7bbc2021b-10",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403104733,
+        "writeAcknowledgedAtMs": 1797403104766,
+        "websiteDetectedAtMs": 1797403106503,
+        "latencyMs": 1770,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0991",
+        "updateId": "load-w2-probe-1ff7bbc2021b-11",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403107369,
+        "writeAcknowledgedAtMs": 1797403107401,
+        "websiteDetectedAtMs": 1797403109250,
+        "latencyMs": 1881,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0992",
+        "updateId": "load-w2-probe-1ff7bbc2021b-12",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403110533,
+        "writeAcknowledgedAtMs": 1797403110566,
+        "websiteDetectedAtMs": 1797403112755,
+        "latencyMs": 2222,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0993",
+        "updateId": "load-w2-probe-1ff7bbc2021b-13",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403113169,
+        "writeAcknowledgedAtMs": 1797403113199,
+        "websiteDetectedAtMs": 1797403115392,
+        "latencyMs": 2223,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0994",
+        "updateId": "load-w2-probe-1ff7bbc2021b-14",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403116333,
+        "writeAcknowledgedAtMs": 1797403116366,
+        "websiteDetectedAtMs": 1797403118628,
+        "latencyMs": 2295,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0995",
+        "updateId": "load-w2-probe-1ff7bbc2021b-15",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403118969,
+        "writeAcknowledgedAtMs": 1797403118996,
+        "websiteDetectedAtMs": 1797403120271,
+        "latencyMs": 1302,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0996",
+        "updateId": "load-w2-probe-1ff7bbc2021b-16",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403122133,
+        "writeAcknowledgedAtMs": 1797403122167,
+        "websiteDetectedAtMs": 1797403124276,
+        "latencyMs": 2143,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0997",
+        "updateId": "load-w2-probe-1ff7bbc2021b-17",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403124769,
+        "writeAcknowledgedAtMs": 1797403124802,
+        "websiteDetectedAtMs": 1797403126263,
+        "latencyMs": 1494,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0998",
+        "updateId": "load-w2-probe-1ff7bbc2021b-18",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403127933,
+        "writeAcknowledgedAtMs": 1797403127969,
+        "websiteDetectedAtMs": 1797403129854,
+        "latencyMs": 1921,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-0999",
+        "updateId": "load-w2-probe-1ff7bbc2021b-19",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403130569,
+        "writeAcknowledgedAtMs": 1797403130600,
+        "websiteDetectedAtMs": 1797403132448,
+        "latencyMs": 1879,
+        "status": "observed"
+      },
+      {
+        "playerId": "W2-CUONG-SIM-1000",
+        "updateId": "load-w2-probe-1ff7bbc2021b-20",
+        "writeStatus": "ok",
+        "writeStartedAtMs": 1797403133733,
+        "writeAcknowledgedAtMs": 1797403133766,
+        "websiteDetectedAtMs": 1797403135948,
+        "latencyMs": 2215,
+        "status": "observed"
+      }
+    ]
+  }
+}
