@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="leaderboard-api" content="https://qvfmadnwk3.execute-api.us-east-1.amazonaws.com/leaderboard">
+  <title>Bảng xếp hạng Top 10</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="leaderboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Game Leaderboard</p>
+        <h1>Bảng xếp hạng <span>Top 10</span></h1>
+      </div>
+      <p id="connection" class="connection" role="status" data-state="loading">Đang kết nối</p>
+    </header>
+
+    <section class="board" aria-label="Bảng điểm Top 10">
+      <table>
+        <thead>
+          <tr><th scope="col">Hạng</th><th scope="col">Người chơi</th><th scope="col">Điểm</th></tr>
+        </thead>
+        <tbody id="players"></tbody>
+      </table>
+      <p id="empty" class="empty">Đang tải bảng xếp hạng…</p>
+      <footer class="board-footer">
+        <span>Cập nhật bảng lúc <time id="generated-at">—</time></span>
+        <span id="update-notice" role="status"></span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

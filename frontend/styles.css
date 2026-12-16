@@ -1,0 +1,57 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #10141c;
+  color: #f1f5fa;
+  --panel: #171d28;
+  --line: #2e3949;
+  --muted: #a9b7c9;
+  --accent: #81ebc4;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+main {
+  width: min(calc(100% - 2rem), 52rem);
+  margin: clamp(2rem, 8vw, 5rem) auto;
+}
+
+.page-header, .board-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.25rem;
+}
+
+.page-header { margin-bottom: 1.5rem; }
+.eyebrow { color: var(--muted); font-size: .8rem; margin: 0 0 .45rem; }
+h1 { margin: 0; font-size: clamp(1.65rem, 5vw, 2.75rem); line-height: 1.13; }
+h1 span { color: var(--accent); white-space: nowrap; }
+
+.connection {
+  margin: 0;
+  color: var(--muted);
+  font-size: .85rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  padding: .4rem .75rem;
+}
+
+.connection[data-state="online"] { color: var(--accent); }
+.connection[data-state="error"] { color: #ffb5ad; }
+.board { background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; overflow: hidden; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th, td { padding: .8rem clamp(.6rem, 3vw, 1.3rem); text-align: left; vertical-align: middle; }
+th { background: #202a39; color: var(--muted); font-size: .85rem; }
+th:first-child { width: clamp(3.5rem, 14vw, 6rem); }
+th:last-child { width: clamp(5rem, 24vw, 10rem); }
+th:last-child, td:last-child { text-align: right; }
+td { border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+td:first-child, td:last-child { font-variant-numeric: tabular-nums; font-weight: 700; }
+tbody tr:first-child td:first-child { color: var(--accent); }
+.player-id { display: block; color: var(--muted); font-size: .75rem; margin-top: .15rem; }
+.empty { margin: 0; padding: 2rem 1rem; color: var(--muted); text-align: center; }
+.board-footer { min-height: 3.2rem; padding: .75rem 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+#update-notice { color: var(--accent); overflow-wrap: anywhere; }
