@@ -1,0 +1,17 @@
+Id,m1,m2,m3
+StatusCode,Complete,Complete,Complete
+Messages,,,
+Full label,us-east-1:AWS/Lambda FunctionName:update-leaderboard IteratorAge Average 300,us-east-1:AWS/Lambda FunctionName:update-leaderboard Errors Average 300,us-east-1:AWS/Lambda FunctionName:update-leaderboard Throttles Average 300
+Label,IteratorAge,Errors,Throttles
+2026/12/16 01:45:00,,,
+2026/12/16 01:50:00,,,
+2026/12/16 01:55:00,1028,0,0
+2026/12/16 02:00:00,,,
+2026/12/16 02:05:00,,,
+2026/12/16 02:10:00,,,
+2026/12/16 02:15:00,,,
+2026/12/16 02:20:00,,,
+2026/12/16 02:25:00,,,
+2026/12/16 02:30:00,1459.4,0,0
+2026/12/16 02:35:00,731.8571428571429,0,0
+2026/12/16 02:40:00,,0,0
