@@ -1,0 +1,34 @@
+{
+  "region": "us-east-1",
+  "accountId": "992382616879",
+  "functionName": "update-leaderboard",
+  "mapping": {
+    "uuid": "7b26bc6c-b3cf-4672-a889-fd88eaca7946",
+    "state": "Enabled",
+    "startingPosition": "LATEST",
+    "batchSize": 10,
+    "batchingWindowSeconds": 1,
+    "parallelizationFactor": 1,
+    "reservedConcurrency": 1,
+    "lastProcessingResult": "OK"
+  },
+  "test": {
+    "playerId": "W2-CUONG-SIM-0825",
+    "oldScore": 10000,
+    "newScore": 10001,
+    "oldRank": 2,
+    "newRank": 1,
+    "updateId": "w2-stream-27db24ec-b49e-4d23-b161-ef6d41e4bc4f",
+    "writeStartedAtMs": 1797402296582,
+    "writeAcknowledgedAtMs": 1797402296623,
+    "leaderboardGeneratedAtMs": 1797402298799,
+    "websiteDetectedAtMs": 1797402300402,
+    "writeToWebsiteMs": 3820,
+    "acknowledgementToWebsiteMs": 3779,
+    "lambdaRequestId": "7838f1f9-f2f5-4ea2-9a97-fae19b818a4a",
+    "lambdaBatchSize": 1,
+    "lambdaDurationMs": 608,
+    "websiteReloadedAfterWrite": false,
+    "measurement": "One sample. CloudShell recorded the start of DynamoDB UpdateItem. The S3 page recorded when it rendered and detected the matching updateId. The two clocks were not independently calibrated."
+  }
+}
