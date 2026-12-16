@@ -1,0 +1,361 @@
+{
+  "account": "975050045618",
+  "region": "us-east-1",
+  "source": "DynamoDB PartiQL editor",
+  "initialScores": [
+    {
+      "playerId": "week02-dong-1797386171744",
+      "score": 251,
+      "updateId": "week02-stream-1797386171744"
+    },
+    {
+      "playerId": "week01-dong-1796890388930",
+      "score": 150,
+      "updateId": "write-1796890388930"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-01",
+      "score": 140,
+      "updateId": "week02-rank-1797388482230-01-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-02",
+      "score": 130,
+      "updateId": "week02-rank-1797388482230-02-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-03",
+      "score": 120,
+      "updateId": "week02-rank-1797388482230-03-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-04",
+      "score": 110,
+      "updateId": "week02-rank-1797388482230-04-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-05",
+      "score": 100,
+      "updateId": "week02-rank-1797388482230-05-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-06",
+      "score": 90,
+      "updateId": "week02-rank-1797388482230-06-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-07",
+      "score": 80,
+      "updateId": "week02-rank-1797388482230-07-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-08",
+      "score": 70,
+      "updateId": "week02-rank-1797388482230-08-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-09",
+      "score": 70,
+      "updateId": "week02-rank-1797388482230-09-insert"
+    }
+  ],
+  "initialGlobal": {
+    "generatedAt": 1797388509352,
+    "topPlayers": [
+      {
+        "rank": 1,
+        "playerId": "week02-dong-1797386171744",
+        "score": 251,
+        "updateId": "week02-stream-1797386171744"
+      },
+      {
+        "rank": 2,
+        "playerId": "week01-dong-1796890388930",
+        "score": 150,
+        "updateId": "write-1796890388930"
+      },
+      {
+        "rank": 3,
+        "playerId": "week02-rank-1797388482230-01",
+        "score": 140,
+        "updateId": "week02-rank-1797388482230-01-insert"
+      },
+      {
+        "rank": 4,
+        "playerId": "week02-rank-1797388482230-02",
+        "score": 130,
+        "updateId": "week02-rank-1797388482230-02-insert"
+      },
+      {
+        "rank": 5,
+        "playerId": "week02-rank-1797388482230-03",
+        "score": 120,
+        "updateId": "week02-rank-1797388482230-03-insert"
+      },
+      {
+        "rank": 6,
+        "playerId": "week02-rank-1797388482230-04",
+        "score": 110,
+        "updateId": "week02-rank-1797388482230-04-insert"
+      },
+      {
+        "rank": 7,
+        "playerId": "week02-rank-1797388482230-05",
+        "score": 100,
+        "updateId": "week02-rank-1797388482230-05-insert"
+      },
+      {
+        "rank": 8,
+        "playerId": "week02-rank-1797388482230-06",
+        "score": 90,
+        "updateId": "week02-rank-1797388482230-06-insert"
+      },
+      {
+        "rank": 9,
+        "playerId": "week02-rank-1797388482230-07",
+        "score": 80,
+        "updateId": "week02-rank-1797388482230-07-insert"
+      },
+      {
+        "rank": 10,
+        "playerId": "week02-rank-1797388482230-08",
+        "score": 70,
+        "updateId": "week02-rank-1797388482230-08-insert"
+      }
+    ]
+  },
+  "updates": [
+    {
+      "score": 160,
+      "updateId": "week02-rank-1797388482230-09-update-1",
+      "updatedAt": 1797388559542
+    },
+    {
+      "score": 270,
+      "updateId": "week02-rank-1797388482230-09-update-2",
+      "updatedAt": 1797388559543
+    },
+    {
+      "score": 145,
+      "updateId": "week02-rank-1797388482230-09-update-3",
+      "updatedAt": 1797388559544
+    }
+  ],
+  "finalScores": [
+    {
+      "playerId": "week02-dong-1797386171744",
+      "score": 251,
+      "updateId": "week02-stream-1797386171744"
+    },
+    {
+      "playerId": "week01-dong-1796890388930",
+      "score": 150,
+      "updateId": "write-1796890388930"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-01",
+      "score": 140,
+      "updateId": "week02-rank-1797388482230-01-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-02",
+      "score": 130,
+      "updateId": "week02-rank-1797388482230-02-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-03",
+      "score": 120,
+      "updateId": "week02-rank-1797388482230-03-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-04",
+      "score": 110,
+      "updateId": "week02-rank-1797388482230-04-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-05",
+      "score": 100,
+      "updateId": "week02-rank-1797388482230-05-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-06",
+      "score": 90,
+      "updateId": "week02-rank-1797388482230-06-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-07",
+      "score": 80,
+      "updateId": "week02-rank-1797388482230-07-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-08",
+      "score": 70,
+      "updateId": "week02-rank-1797388482230-08-insert"
+    },
+    {
+      "playerId": "week02-rank-1797388482230-09",
+      "score": 145,
+      "updateId": "week02-rank-1797388482230-09-update-3"
+    }
+  ],
+  "finalGlobal": {
+    "generatedAt": 1797388574654,
+    "topPlayers": [
+      {
+        "rank": 1,
+        "playerId": "week02-dong-1797386171744",
+        "score": 251,
+        "updateId": "week02-stream-1797386171744"
+      },
+      {
+        "rank": 2,
+        "playerId": "week01-dong-1796890388930",
+        "score": 150,
+        "updateId": "write-1796890388930"
+      },
+      {
+        "rank": 3,
+        "playerId": "week02-rank-1797388482230-09",
+        "score": 145,
+        "updateId": "week02-rank-1797388482230-09-update-3"
+      },
+      {
+        "rank": 4,
+        "playerId": "week02-rank-1797388482230-01",
+        "score": 140,
+        "updateId": "week02-rank-1797388482230-01-insert"
+      },
+      {
+        "rank": 5,
+        "playerId": "week02-rank-1797388482230-02",
+        "score": 130,
+        "updateId": "week02-rank-1797388482230-02-insert"
+      },
+      {
+        "rank": 6,
+        "playerId": "week02-rank-1797388482230-03",
+        "score": 120,
+        "updateId": "week02-rank-1797388482230-03-insert"
+      },
+      {
+        "rank": 7,
+        "playerId": "week02-rank-1797388482230-04",
+        "score": 110,
+        "updateId": "week02-rank-1797388482230-04-insert"
+      },
+      {
+        "rank": 8,
+        "playerId": "week02-rank-1797388482230-05",
+        "score": 100,
+        "updateId": "week02-rank-1797388482230-05-insert"
+      },
+      {
+        "rank": 9,
+        "playerId": "week02-rank-1797388482230-06",
+        "score": 90,
+        "updateId": "week02-rank-1797388482230-06-insert"
+      },
+      {
+        "rank": 10,
+        "playerId": "week02-rank-1797388482230-07",
+        "score": 80,
+        "updateId": "week02-rank-1797388482230-07-insert"
+      }
+    ]
+  },
+  "replay": {
+    "method": "Two synchronous invocations in Lambda Test using the same simulated DynamoDB Streams event for the older 270-point update",
+    "eventId": "week02-replay-modify-09-update-2",
+    "eventName": "MODIFY",
+    "eventScore": 270,
+    "executions": [
+      {
+        "requestId": "b030d773-7b05-4fa4-85b8-195c64d6237c",
+        "recordCount": 1,
+        "eventCounts": {
+          "MODIFY": 1
+        },
+        "status": "updated",
+        "topCount": 10,
+        "generatedAt": 1797388816818,
+        "durationMs": 260.48
+      },
+      {
+        "requestId": "26da3fc1-9d3b-4fe7-8d63-ece006214752",
+        "recordCount": 1,
+        "eventCounts": {
+          "MODIFY": 1
+        },
+        "status": "updated",
+        "topCount": 10,
+        "generatedAt": 1797388839292,
+        "durationMs": 74.44
+      }
+    ],
+    "globalAfterReplay": {
+      "generatedAt": 1797388839292,
+      "topPlayers": [
+        {
+          "rank": 1,
+          "playerId": "week02-dong-1797386171744",
+          "score": 251,
+          "updateId": "week02-stream-1797386171744"
+        },
+        {
+          "rank": 2,
+          "playerId": "week01-dong-1796890388930",
+          "score": 150,
+          "updateId": "write-1796890388930"
+        },
+        {
+          "rank": 3,
+          "playerId": "week02-rank-1797388482230-09",
+          "score": 145,
+          "updateId": "week02-rank-1797388482230-09-update-3"
+        },
+        {
+          "rank": 4,
+          "playerId": "week02-rank-1797388482230-01",
+          "score": 140,
+          "updateId": "week02-rank-1797388482230-01-insert"
+        },
+        {
+          "rank": 5,
+          "playerId": "week02-rank-1797388482230-02",
+          "score": 130,
+          "updateId": "week02-rank-1797388482230-02-insert"
+        },
+        {
+          "rank": 6,
+          "playerId": "week02-rank-1797388482230-03",
+          "score": 120,
+          "updateId": "week02-rank-1797388482230-03-insert"
+        },
+        {
+          "rank": 7,
+          "playerId": "week02-rank-1797388482230-04",
+          "score": 110,
+          "updateId": "week02-rank-1797388482230-04-insert"
+        },
+        {
+          "rank": 8,
+          "playerId": "week02-rank-1797388482230-05",
+          "score": 100,
+          "updateId": "week02-rank-1797388482230-05-insert"
+        },
+        {
+          "rank": 9,
+          "playerId": "week02-rank-1797388482230-06",
+          "score": 90,
+          "updateId": "week02-rank-1797388482230-06-insert"
+        },
+        {
+          "rank": 10,
+          "playerId": "week02-rank-1797388482230-07",
+          "score": 80,
+          "updateId": "week02-rank-1797388482230-07-insert"
+        }
+      ]
+    }
+  }
+}
