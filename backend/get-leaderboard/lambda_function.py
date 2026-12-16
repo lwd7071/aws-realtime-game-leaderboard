@@ -38,7 +38,9 @@ def lambda_handler(event, context):
                 "playerId": player["playerId"],
                 "playerName": player["playerName"],
                 "score": int(player["score"]),
-                "updatedAt": int(player["updatedAt"]),
+                "updatedAt": (
+                    int(player["updatedAt"]) if player.get("updatedAt") is not None else None
+                ),
                 "updateId": player["updateId"],
             }
             for player in item.get("topPlayers", [])[:10]

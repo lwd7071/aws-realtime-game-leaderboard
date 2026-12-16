@@ -20,7 +20,7 @@ Lambda đọc nhất quán item có `leaderboardId = GLOBAL` từ bảng `Leader
 }
 ```
 
-`rank`, `score`, `updatedAt` và `generatedAt` là số nguyên JSON. `updatedAt` là thời điểm ghi điểm của từng người chơi. `generatedAt` là thời điểm tạo bảng xếp hạng. Cả hai dùng Unix epoch tính theo mili giây. `playerId`, `playerName` và `updateId` là chuỗi. Website dùng `topPlayers[].updateId` để đối chiếu lượt cập nhật điểm đã xuất hiện.
+`rank`, `score`, `updatedAt` và `generatedAt` là số nguyên JSON khi có giá trị. `updatedAt` là thời điểm ghi điểm của từng người chơi và trả về `null` nếu bản ghi không có thời điểm cập nhật. `generatedAt` là thời điểm tạo bảng xếp hạng. Cả hai dùng Unix epoch tính theo mili giây. `playerId`, `playerName` và `updateId` là chuỗi. Website dùng `topPlayers[].updateId` để đối chiếu lượt cập nhật điểm đã xuất hiện.
 
 ## Phản hồi HTTP 200 khi chưa có item GLOBAL
 
