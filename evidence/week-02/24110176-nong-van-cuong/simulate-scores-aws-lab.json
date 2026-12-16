@@ -1,0 +1,130 @@
+{
+  "collectedAtUtc": "2026-12-15T14:46:39Z",
+  "accountId": "992382616879",
+  "scriptSha256": "835d39360d3a59bcf77e0e4325b661bb6c7733dcc9c00b9a85b1995dace1ab65",
+  "command": "python3 scripts/simulate_scores.py --players 1000 --updates 1100 --rate 19 --workers 16 --player-prefix W2-CUONG-SIM",
+  "smoke": {
+    "table": "Scores",
+    "region": "us-east-1",
+    "runId": "799b82f02a454205a41b6159015b395a",
+    "startedAtUtc": "2026-12-15T14:39:08+00:00",
+    "playerPrefix": "W2-CUONG-SMOKE",
+    "configuredPlayers": 1000,
+    "playersWithSuccessfulUpdates": 20,
+    "targetUpdatesPerSecond": 5.0,
+    "workers": 8,
+    "attempted": 20,
+    "succeeded": 20,
+    "failed": 0,
+    "errorsByCode": {},
+    "elapsedSeconds": 3.81,
+    "successfulUpdatesPerSecond": 5.25
+  },
+  "sequentialBaseline": {
+    "table": "Scores",
+    "region": "us-east-1",
+    "runId": "f723eda94499488ab9d71a34944f488e",
+    "startedAtUtc": "2026-12-15T14:34:13+00:00",
+    "playerPrefix": "W2-CUONG-SIM",
+    "configuredPlayers": 1000,
+    "playersWithSuccessfulUpdates": 1000,
+    "targetUpdatesPerSecond": 18.3333333333,
+    "attempted": 1100,
+    "succeeded": 1100,
+    "failed": 0,
+    "errorsByCode": {},
+    "elapsedSeconds": 107.879,
+    "successfulUpdatesPerSecond": 10.197
+  },
+  "eightWorkerRun": {
+    "table": "Scores",
+    "region": "us-east-1",
+    "runId": "c0256390e7db43e7b421f8ad0ccc9d61",
+    "startedAtUtc": "2026-12-15T14:39:12+00:00",
+    "playerPrefix": "W2-CUONG-SIM",
+    "configuredPlayers": 1000,
+    "playersWithSuccessfulUpdates": 1000,
+    "targetUpdatesPerSecond": 18.3333333333,
+    "workers": 8,
+    "attempted": 1100,
+    "succeeded": 1100,
+    "failed": 0,
+    "errorsByCode": {},
+    "elapsedSeconds": 141.475,
+    "successfulUpdatesPerSecond": 7.775
+  },
+  "finalRun": {
+    "table": "Scores",
+    "region": "us-east-1",
+    "runId": "ee62fcfcf6ee4fa4b97a62a9827ee1f6",
+    "startedAtUtc": "2026-12-15T14:43:11+00:00",
+    "playerPrefix": "W2-CUONG-SIM",
+    "configuredPlayers": 1000,
+    "playersWithSuccessfulUpdates": 1000,
+    "targetUpdatesPerSecond": 19.0,
+    "workers": 16,
+    "attempted": 1100,
+    "succeeded": 1100,
+    "failed": 0,
+    "errorsByCode": {},
+    "elapsedSeconds": 184.929,
+    "successfulUpdatesPerSecond": 5.948
+  },
+  "readback": {
+    "method": "ConsistentRead Scan filtered by playerId and runId, plus GetItem",
+    "count": 1000,
+    "scannedCount": 1020,
+    "sampleItem": {
+      "playerId": "W2-CUONG-SIM-0100",
+      "score": "8699",
+      "updatedAt": "1797345976113",
+      "updateId": "ee62fcfcf6ee4fa4b97a62a9827ee1f6-1100"
+    }
+  },
+  "diagnostics": [
+    {
+      "workers": 1,
+      "elapsed": 5.138,
+      "succeeded": 60,
+      "rate": 11.678,
+      "latencyMedian": 0.007,
+      "latencyMax": 1.009,
+      "gapMedian": 0.055,
+      "gapMax": 1.009,
+      "retries": 0
+    },
+    {
+      "workers": 4,
+      "elapsed": 3.327,
+      "succeeded": 60,
+      "rate": 18.035,
+      "latencyMedian": 0.006,
+      "latencyMax": 1.0084,
+      "gapMedian": 0.055,
+      "gapMax": 0.134,
+      "retries": 0
+    },
+    {
+      "workers": 8,
+      "elapsed": 3.23,
+      "succeeded": 60,
+      "rate": 18.577,
+      "latencyMedian": 0.007,
+      "latencyMax": 1.0062,
+      "gapMedian": 0.055,
+      "gapMax": 0.055,
+      "retries": 0
+    },
+    {
+      "workers": 16,
+      "elapsed": 3.303,
+      "succeeded": 60,
+      "rate": 18.168,
+      "latencyMedian": 0.006,
+      "latencyMax": 1.0084,
+      "gapMedian": 0.055,
+      "gapMax": 0.055,
+      "retries": 0
+    }
+  ]
+}
