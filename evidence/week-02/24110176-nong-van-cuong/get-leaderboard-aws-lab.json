@@ -1,0 +1,60 @@
+{
+  "collectedAtUtc": "2026-12-15T14:05:58Z",
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "lambda": {
+    "FunctionName": "get-leaderboard",
+    "FunctionArn": "arn:aws:lambda:us-east-1:992382616879:function:get-leaderboard",
+    "State": "Active",
+    "LastUpdateStatus": "Successful",
+    "Runtime": "python3.13",
+    "Handler": "lambda_function.lambda_handler",
+    "Role": "arn:aws:iam::992382616879:role/LabRole",
+    "Table": "Leaderboard",
+    "CodeSHA256": "gUAraYH/BeV42GIdbxB8gvSvbFqTahHM0d1S/ff6VNs=",
+    "ReservedConcurrentExecutions": 4
+  },
+  "api": {
+    "Name": "realtime-game-leaderboard",
+    "ApiId": "qvfmadnwk3",
+    "Endpoint": "https://qvfmadnwk3.execute-api.us-east-1.amazonaws.com",
+    "ProtocolType": "HTTP",
+    "Tags": {
+      "Project": "GameLeaderboard",
+      "Owner": "NongVanCuong"
+    }
+  },
+  "route": {
+    "RouteId": "eaccqbf",
+    "RouteKey": "GET /leaderboard",
+    "Target": "integrations/ospb7xm",
+    "AuthorizationType": "NONE"
+  },
+  "integration": {
+    "IntegrationId": "ospb7xm",
+    "IntegrationType": "AWS_PROXY",
+    "IntegrationUri": "arn:aws:lambda:us-east-1:992382616879:function:get-leaderboard",
+    "PayloadFormatVersion": "2.0"
+  },
+  "stage": {
+    "StageName": "$default",
+    "AutoDeploy": true,
+    "DeploymentId": "xpxpph"
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://qvfmadnwk3.execute-api.us-east-1.amazonaws.com/leaderboard",
+    "status": 200,
+    "headers": [
+      "HTTP/2 200 ",
+      "date: Tue, 15 Dec 2026 14:05:28 GMT",
+      "content-type: application/json; charset=utf-8",
+      "cache-control: no-store",
+      "apigw-requestid: IbheYj_VoAMESwA="
+    ],
+    "body": {
+      "topPlayers": [],
+      "generatedAt": null
+    }
+  }
+}
