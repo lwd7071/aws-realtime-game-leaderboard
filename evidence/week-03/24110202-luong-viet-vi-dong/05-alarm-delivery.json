@@ -1,0 +1,104 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "topicArn": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+  "mode": "SetAlarmState",
+  "testReason": "[TEST] Week 3 SNS delivery 20261221T153217Z",
+  "startedAtUtc": "2026-12-21 15:32:17.593249+00:00",
+  "confirmedEmailSubscriptions": 1,
+  "alarms": {
+    "Errors": {
+      "alarmName": "game-leaderboard-update-leaderboard-alarms-Errors",
+      "stateBefore": "OK",
+      "requestedAtUtc": "2026-12-21 15:32:17.622993+00:00",
+      "setAlarmRequestId": "6ffe7469-3523-46cd-9715-d3c683f76056",
+      "snsAction": {
+        "AlarmName": "game-leaderboard-update-leaderboard-alarms-Errors",
+        "AlarmType": "MetricAlarm",
+        "Timestamp": "2026-12-21 15:32:17.689000+00:00",
+        "HistoryItemType": "Action",
+        "HistorySummary": "Successfully executed action arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+        "HistoryData": "{\"actionState\":\"Succeeded\",\"stateUpdateTimestamp\":1797867137651,\"notificationResource\":\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\",\"publishedMessage\":\"{\\\"default\\\":\\\"{\\\\\\\"AlarmName\\\\\\\":\\\\\\\"game-leaderboard-update-leaderboard-alarms-Errors\\\\\\\",\\\\\\\"AlarmDescription\\\\\\\":\\\\\\\"update-leaderboard: Errors (Sum)\\\\\\\",\\\\\\\"AWSAccountId\\\\\\\":\\\\\\\"975050045618\\\\\\\",\\\\\\\"AlarmConfigurationUpdatedTimestamp\\\\\\\":\\\\\\\"2026-12-21T11:22:29.784+0000\\\\\\\",\\\\\\\"NewStateValue\\\\\\\":\\\\\\\"ALARM\\\\\\\",\\\\\\\"NewStateReason\\\\\\\":\\\\\\\"[TEST] Week 3 SNS delivery 20261221T153217Z\\\\\\\",\\\\\\\"StateChangeTime\\\\\\\":\\\\\\\"2026-12-21T15:32:17.651+0000\\\\\\\",\\\\\\\"Region\\\\\\\":\\\\\\\"US East (N. Virginia)\\\\\\\",\\\\\\\"AlarmArn\\\\\\\":\\\\\\\"arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-Errors\\\\\\\",\\\\\\\"OldStateValue\\\\\\\":\\\\\\\"OK\\\\\\\",\\\\\\\"ActionExecutedAfterMuteWindow\\\\\\\":false,\\\\\\\"OKActions\\\\\\\":[],\\\\\\\"AlarmActions\\\\\\\":[\\\\\\\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\\\\\\\"],\\\\\\\"InsufficientDataActions\\\\\\\":[],\\\\\\\"Trigger\\\\\\\":{\\\\\\\"MetricName\\\\\\\":\\\\\\\"Errors\\\\\\\",\\\\\\\"Namespace\\\\\\\":\\\\\\\"AWS/Lambda\\\\\\\",\\\\\\\"StatisticType\\\\\\\":\\\\\\\"Statistic\\\\\\\",\\\\\\\"Statistic\\\\\\\":\\\\\\\"SUM\\\\\\\",\\\\\\\"Unit\\\\\\\":null,\\\\\\\"Dimensions\\\\\\\":[{\\\\\\\"value\\\\\\\":\\\\\\\"update-leaderboard\\\\\\\",\\\\\\\"name\\\\\\\":\\\\\\\"FunctionName\\\\\\\"}],\\\\\\\"Period\\\\\\\":60,\\\\\\\"EvaluationPeriods\\\\\\\":1,\\\\\\\"DatapointsToAlarm\\\\\\\":1,\\\\\\\"ComparisonOperator\\\\\\\":\\\\\\\"GreaterThanOrEqualToThreshold\\\\\\\",\\\\\\\"Threshold\\\\\\\":1.0,\\\\\\\"TreatMissingData\\\\\\\":\\\\\\\"notBreaching\\\\\\\",\\\\\\\"EvaluateLowSampleCountPercentile\\\\\\\":\\\\\\\"\\\\\\\"}}\\\",\\\"sms\\\":\\\"ALARM: \\\\\\\"game-leaderboard-update-leaderboard-alarms-Errors\\\\\\\" in US East (N. Virginia)\\\",\\\"email\\\":\\\"You are receiving this email because your Amazon CloudWatch Alarm \\\\\\\"game-leaderboard-update-leaderboard-alarms-Errors\\\\\\\" in the US East (N. Virginia) region has entered the ALARM state, because \\\\\\\"[TEST] Week 3 SNS delivery 20261221T153217Z\\\\\\\" at \\\\\\\"Monday 21 December, 2026 15:32:17 UTC\\\\\\\".\\\\n\\\\nView this alarm in the AWS Management Console:\\\\nhttps://us-east-1.console.aws.amazon.com/cloudwatch/deeplink.js?region=us-east-1#alarmsV2:alarm/game-leaderboard-update-leaderboard-alarms-Errors\\\\n\\\\nAlarm Details:\\\\n- Name:                       game-leaderboard-update-leaderboard-alarms-Errors\\\\n- Description:                update-leaderboard: Errors (Sum)\\\\n- State Change:               OK -> ALARM\\\\n- Reason for State Change:    [TEST] Week 3 SNS delivery 20261221T153217Z\\\\n- Timestamp:                  Monday 21 December, 2026 15:32:17 UTC\\\\n- AWS Account:                975050045618\\\\n- Alarm Arn:                  arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-Errors\\\\n\\\\nThreshold:\\\\n- The alarm is in the ALARM state when the metric is GreaterThanOrEqualToThreshold 1.0 for at least 1 of the last 1 period(s) of 60 seconds. \\\\n\\\\nMonitored Metric:\\\\n- MetricNamespace:                     AWS/Lambda\\\\n- MetricName:                          Errors\\\\n- Dimensions:                          [FunctionName = update-leaderboard]\\\\n- Period:                              60 seconds\\\\n- Statistic:                           Sum\\\\n- Unit:                                not specified\\\\n- TreatMissingData:                    notBreaching\\\\n\\\\n\\\\nState Change Actions:\\\\n- OK: \\\\n- ALARM: [arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms]\\\\n- INSUFFICIENT_DATA: \\\\n\\\"}\",\"error\":null,\"muteWindowEndTimestamp\":null}"
+      },
+      "stateUpdate": {
+        "AlarmName": "game-leaderboard-update-leaderboard-alarms-Errors",
+        "AlarmType": "MetricAlarm",
+        "Timestamp": "2026-12-21 15:32:17.651000+00:00",
+        "HistoryItemType": "StateUpdate",
+        "HistorySummary": "Alarm updated from OK to ALARM",
+        "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-21T11:22:59.775+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-21T11:21:00.000+0000\"}]}},\"newState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"[TEST] Week 3 SNS delivery 20261221T153217Z\"}}"
+      },
+      "stateAfter": "ALARM"
+    },
+    "Throttles": {
+      "alarmName": "game-leaderboard-update-leaderboard-alarms-Throttles",
+      "stateBefore": "OK",
+      "requestedAtUtc": "2026-12-21 15:32:17.684741+00:00",
+      "setAlarmRequestId": "7db30f4b-6404-4508-ac3c-34f8b028498b",
+      "snsAction": {
+        "AlarmName": "game-leaderboard-update-leaderboard-alarms-Throttles",
+        "AlarmType": "MetricAlarm",
+        "Timestamp": "2026-12-21 15:32:17.757000+00:00",
+        "HistoryItemType": "Action",
+        "HistorySummary": "Successfully executed action arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+        "HistoryData": "{\"actionState\":\"Succeeded\",\"stateUpdateTimestamp\":1797867137727,\"notificationResource\":\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\",\"publishedMessage\":\"{\\\"default\\\":\\\"{\\\\\\\"AlarmName\\\\\\\":\\\\\\\"game-leaderboard-update-leaderboard-alarms-Throttles\\\\\\\",\\\\\\\"AlarmDescription\\\\\\\":\\\\\\\"update-leaderboard: Throttles (Sum)\\\\\\\",\\\\\\\"AWSAccountId\\\\\\\":\\\\\\\"975050045618\\\\\\\",\\\\\\\"AlarmConfigurationUpdatedTimestamp\\\\\\\":\\\\\\\"2026-12-21T11:22:30.757+0000\\\\\\\",\\\\\\\"NewStateValue\\\\\\\":\\\\\\\"ALARM\\\\\\\",\\\\\\\"NewStateReason\\\\\\\":\\\\\\\"[TEST] Week 3 SNS delivery 20261221T153217Z\\\\\\\",\\\\\\\"StateChangeTime\\\\\\\":\\\\\\\"2026-12-21T15:32:17.727+0000\\\\\\\",\\\\\\\"Region\\\\\\\":\\\\\\\"US East (N. Virginia)\\\\\\\",\\\\\\\"AlarmArn\\\\\\\":\\\\\\\"arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-Throttles\\\\\\\",\\\\\\\"OldStateValue\\\\\\\":\\\\\\\"OK\\\\\\\",\\\\\\\"ActionExecutedAfterMuteWindow\\\\\\\":false,\\\\\\\"OKActions\\\\\\\":[],\\\\\\\"AlarmActions\\\\\\\":[\\\\\\\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\\\\\\\"],\\\\\\\"InsufficientDataActions\\\\\\\":[],\\\\\\\"Trigger\\\\\\\":{\\\\\\\"MetricName\\\\\\\":\\\\\\\"Throttles\\\\\\\",\\\\\\\"Namespace\\\\\\\":\\\\\\\"AWS/Lambda\\\\\\\",\\\\\\\"StatisticType\\\\\\\":\\\\\\\"Statistic\\\\\\\",\\\\\\\"Statistic\\\\\\\":\\\\\\\"SUM\\\\\\\",\\\\\\\"Unit\\\\\\\":null,\\\\\\\"Dimensions\\\\\\\":[{\\\\\\\"value\\\\\\\":\\\\\\\"update-leaderboard\\\\\\\",\\\\\\\"name\\\\\\\":\\\\\\\"FunctionName\\\\\\\"}],\\\\\\\"Period\\\\\\\":60,\\\\\\\"EvaluationPeriods\\\\\\\":1,\\\\\\\"DatapointsToAlarm\\\\\\\":1,\\\\\\\"ComparisonOperator\\\\\\\":\\\\\\\"GreaterThanOrEqualToThreshold\\\\\\\",\\\\\\\"Threshold\\\\\\\":1.0,\\\\\\\"TreatMissingData\\\\\\\":\\\\\\\"notBreaching\\\\\\\",\\\\\\\"EvaluateLowSampleCountPercentile\\\\\\\":\\\\\\\"\\\\\\\"}}\\\",\\\"sms\\\":\\\"ALARM: \\\\\\\"game-leaderboard-update-leaderboard-alarms-Throttles\\\\\\\" in US East (N. Virginia)\\\",\\\"email\\\":\\\"You are receiving this email because your Amazon CloudWatch Alarm \\\\\\\"game-leaderboard-update-leaderboard-alarms-Throttles\\\\\\\" in the US East (N. Virginia) region has entered the ALARM state, because \\\\\\\"[TEST] Week 3 SNS delivery 20261221T153217Z\\\\\\\" at \\\\\\\"Monday 21 December, 2026 15:32:17 UTC\\\\\\\".\\\\n\\\\nView this alarm in the AWS Management Console:\\\\nhttps://us-east-1.console.aws.amazon.com/cloudwatch/deeplink.js?region=us-east-1#alarmsV2:alarm/game-leaderboard-update-leaderboard-alarms-Throttles\\\\n\\\\nAlarm Details:\\\\n- Name:                       game-leaderboard-update-leaderboard-alarms-Throttles\\\\n- Description:                update-leaderboard: Throttles (Sum)\\\\n- State Change:               OK -> ALARM\\\\n- Reason for State Change:    [TEST] Week 3 SNS delivery 20261221T153217Z\\\\n- Timestamp:                  Monday 21 December, 2026 15:32:17 UTC\\\\n- AWS Account:                975050045618\\\\n- Alarm Arn:                  arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-Throttles\\\\n\\\\nThreshold:\\\\n- The alarm is in the ALARM state when the metric is GreaterThanOrEqualToThreshold 1.0 for at least 1 of the last 1 period(s) of 60 seconds. \\\\n\\\\nMonitored Metric:\\\\n- MetricNamespace:                     AWS/Lambda\\\\n- MetricName:                          Throttles\\\\n- Dimensions:                          [FunctionName = update-leaderboard]\\\\n- Period:                              60 seconds\\\\n- Statistic:                           Sum\\\\n- Unit:                                not specified\\\\n- TreatMissingData:                    notBreaching\\\\n\\\\n\\\\nState Change Actions:\\\\n- OK: \\\\n- ALARM: [arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms]\\\\n- INSUFFICIENT_DATA: \\\\n\\\"}\",\"error\":null,\"muteWindowEndTimestamp\":null}"
+      },
+      "stateUpdate": {
+        "AlarmName": "game-leaderboard-update-leaderboard-alarms-Throttles",
+        "AlarmType": "MetricAlarm",
+        "Timestamp": "2026-12-21 15:32:17.727000+00:00",
+        "HistoryItemType": "StateUpdate",
+        "HistorySummary": "Alarm updated from OK to ALARM",
+        "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-21T11:23:03.749+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-21T11:22:00.000+0000\"}]}},\"newState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"[TEST] Week 3 SNS delivery 20261221T153217Z\"}}"
+      },
+      "stateAfter": "OK"
+    },
+    "IteratorAge": {
+      "alarmName": "game-leaderboard-update-leaderboard-alarms-IteratorAge",
+      "stateBefore": "INSUFFICIENT_DATA",
+      "requestedAtUtc": "2026-12-21 15:32:17.776029+00:00",
+      "setAlarmRequestId": "9ee9536b-26b3-4d53-8d2f-39f4a6cbb333",
+      "snsAction": {
+        "AlarmName": "game-leaderboard-update-leaderboard-alarms-IteratorAge",
+        "AlarmType": "MetricAlarm",
+        "Timestamp": "2026-12-21 15:32:17.837000+00:00",
+        "HistoryItemType": "Action",
+        "HistorySummary": "Successfully executed action arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+        "HistoryData": "{\"actionState\":\"Succeeded\",\"stateUpdateTimestamp\":1797867137804,\"notificationResource\":\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\",\"publishedMessage\":\"{\\\"default\\\":\\\"{\\\\\\\"AlarmName\\\\\\\":\\\\\\\"game-leaderboard-update-leaderboard-alarms-IteratorAge\\\\\\\",\\\\\\\"AlarmDescription\\\\\\\":\\\\\\\"update-leaderboard: IteratorAge (Maximum)\\\\\\\",\\\\\\\"AWSAccountId\\\\\\\":\\\\\\\"975050045618\\\\\\\",\\\\\\\"AlarmConfigurationUpdatedTimestamp\\\\\\\":\\\\\\\"2026-12-21T11:22:31.635+0000\\\\\\\",\\\\\\\"NewStateValue\\\\\\\":\\\\\\\"ALARM\\\\\\\",\\\\\\\"NewStateReason\\\\\\\":\\\\\\\"[TEST] Week 3 SNS delivery 20261221T153217Z\\\\\\\",\\\\\\\"StateChangeTime\\\\\\\":\\\\\\\"2026-12-21T15:32:17.804+0000\\\\\\\",\\\\\\\"Region\\\\\\\":\\\\\\\"US East (N. Virginia)\\\\\\\",\\\\\\\"AlarmArn\\\\\\\":\\\\\\\"arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-IteratorAge\\\\\\\",\\\\\\\"OldStateValue\\\\\\\":\\\\\\\"INSUFFICIENT_DATA\\\\\\\",\\\\\\\"ActionExecutedAfterMuteWindow\\\\\\\":false,\\\\\\\"OKActions\\\\\\\":[],\\\\\\\"AlarmActions\\\\\\\":[\\\\\\\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\\\\\\\"],\\\\\\\"InsufficientDataActions\\\\\\\":[],\\\\\\\"Trigger\\\\\\\":{\\\\\\\"MetricName\\\\\\\":\\\\\\\"IteratorAge\\\\\\\",\\\\\\\"Namespace\\\\\\\":\\\\\\\"AWS/Lambda\\\\\\\",\\\\\\\"StatisticType\\\\\\\":\\\\\\\"Statistic\\\\\\\",\\\\\\\"Statistic\\\\\\\":\\\\\\\"MAXIMUM\\\\\\\",\\\\\\\"Unit\\\\\\\":null,\\\\\\\"Dimensions\\\\\\\":[{\\\\\\\"value\\\\\\\":\\\\\\\"update-leaderboard\\\\\\\",\\\\\\\"name\\\\\\\":\\\\\\\"FunctionName\\\\\\\"}],\\\\\\\"Period\\\\\\\":60,\\\\\\\"EvaluationPeriods\\\\\\\":3,\\\\\\\"DatapointsToAlarm\\\\\\\":2,\\\\\\\"ComparisonOperator\\\\\\\":\\\\\\\"GreaterThanThreshold\\\\\\\",\\\\\\\"Threshold\\\\\\\":5000.0,\\\\\\\"TreatMissingData\\\\\\\":\\\\\\\"missing\\\\\\\",\\\\\\\"EvaluateLowSampleCountPercentile\\\\\\\":\\\\\\\"\\\\\\\"}}\\\",\\\"sms\\\":\\\"ALARM: \\\\\\\"game-leaderboard-update-leaderboard-alarms-IteratorAge\\\\\\\" in US East (N. Virginia)\\\",\\\"email\\\":\\\"You are receiving this email because your Amazon CloudWatch Alarm \\\\\\\"game-leaderboard-update-leaderboard-alarms-IteratorAge\\\\\\\" in the US East (N. Virginia) region has entered the ALARM state, because \\\\\\\"[TEST] Week 3 SNS delivery 20261221T153217Z\\\\\\\" at \\\\\\\"Monday 21 December, 2026 15:32:17 UTC\\\\\\\".\\\\n\\\\nView this alarm in the AWS Management Console:\\\\nhttps://us-east-1.console.aws.amazon.com/cloudwatch/deeplink.js?region=us-east-1#alarmsV2:alarm/game-leaderboard-update-leaderboard-alarms-IteratorAge\\\\n\\\\nAlarm Details:\\\\n- Name:                       game-leaderboard-update-leaderboard-alarms-IteratorAge\\\\n- Description:                update-leaderboard: IteratorAge (Maximum)\\\\n- State Change:               INSUFFICIENT_DATA -> ALARM\\\\n- Reason for State Change:    [TEST] Week 3 SNS delivery 20261221T153217Z\\\\n- Timestamp:                  Monday 21 December, 2026 15:32:17 UTC\\\\n- AWS Account:                975050045618\\\\n- Alarm Arn:                  arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-IteratorAge\\\\n\\\\nThreshold:\\\\n- The alarm is in the ALARM state when the metric is GreaterThanThreshold 5000.0 for at least 2 of the last 3 period(s) of 60 seconds. \\\\n\\\\nMonitored Metric:\\\\n- MetricNamespace:                     AWS/Lambda\\\\n- MetricName:                          IteratorAge\\\\n- Dimensions:                          [FunctionName = update-leaderboard]\\\\n- Period:                              60 seconds\\\\n- Statistic:                           Maximum\\\\n- Unit:                                not specified\\\\n- TreatMissingData:                    missing\\\\n\\\\n\\\\nState Change Actions:\\\\n- OK: \\\\n- ALARM: [arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms]\\\\n- INSUFFICIENT_DATA: \\\\n\\\"}\",\"error\":null,\"muteWindowEndTimestamp\":null}"
+      },
+      "stateUpdate": {
+        "AlarmName": "game-leaderboard-update-leaderboard-alarms-IteratorAge",
+        "AlarmType": "MetricAlarm",
+        "Timestamp": "2026-12-21 15:32:17.804000+00:00",
+        "HistoryItemType": "StateUpdate",
+        "HistorySummary": "Alarm updated from INSUFFICIENT_DATA to ALARM",
+        "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"INSUFFICIENT_DATA\",\"stateReason\":\"Insufficient Data: 3 datapoints were unknown.\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-21T11:37:46.907+0000\",\"statistic\":\"Maximum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":5000.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-21T11:36:00.000+0000\"},{\"timestamp\":\"2026-12-21T11:35:00.000+0000\"}]}},\"newState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"[TEST] Week 3 SNS delivery 20261221T153217Z\"}}"
+      },
+      "stateAfter": "ALARM"
+    }
+  },
+  "snsMetrics": {
+    "NumberOfMessagesPublished": [
+      {
+        "Timestamp": "2026-12-21 15:32:00+00:00",
+        "Sum": 1,
+        "Unit": "Count"
+      }
+    ],
+    "NumberOfNotificationsDelivered": [
+      {
+        "Timestamp": "2026-12-21 15:32:00+00:00",
+        "Sum": 3,
+        "Unit": "Count"
+      }
+    ],
+    "NumberOfNotificationsFailed": [
+      {
+        "Timestamp": "2026-12-21 15:32:00+00:00",
+        "Sum": 0,
+        "Unit": "Count"
+      }
+    ]
+  },
+  "checkedAtUtc": "2026-12-21 15:33:08.733335+00:00"
+}
