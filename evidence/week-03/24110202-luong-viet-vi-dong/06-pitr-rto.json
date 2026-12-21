@@ -1,0 +1,258 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "role": "arn:aws:iam::975050045618:role/LabRole",
+  "sourceTable": "Scores",
+  "restorePointUtc": "2026-12-21T15:27:35.179000+00:00",
+  "sourceMappingBefore": {
+    "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+    "State": "Enabled",
+    "BatchSize": 10,
+    "ParallelizationFactor": 1
+  },
+  "resources": {
+    "scores": "Scores-pitr-1221-153235",
+    "leaderboard": "Leaderboard-pitr-1221-153235",
+    "writer": "update-leaderboard-pitr-1221-153235",
+    "reader": "get-leaderboard-pitr-1221-153235",
+    "mappingUuid": "88bd1929-2602-4454-b37b-7a68835cb045",
+    "apiId": "qgbifsvr62"
+  },
+  "timeline": {
+    "restoreRequested": {
+      "atUtc": "2026-12-21T15:32:35.370644+00:00",
+      "secondsSinceStart": 0
+    },
+    "restoreAccepted": {
+      "atUtc": "2026-12-21T15:32:35.861864+00:00",
+      "secondsSinceStart": 0.491
+    },
+    "scoresActive": {
+      "atUtc": "2026-12-21T15:36:07.112508+00:00",
+      "secondsSinceStart": 211.742
+    },
+    "recoveryPathConfigured": {
+      "atUtc": "2026-12-21T15:36:19.569696+00:00",
+      "secondsSinceStart": 224.199
+    },
+    "probeWritten": {
+      "atUtc": "2026-12-21T15:36:19.613645+00:00",
+      "secondsSinceStart": 224.243
+    },
+    "apiValidated": {
+      "atUtc": "2026-12-21T15:37:30.015282+00:00",
+      "secondsSinceStart": 294.645
+    }
+  },
+  "restoredTableArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores-pitr-1221-153235",
+  "initialRestoreStatus": "CREATING",
+  "restoredMarker": {
+    "playerName": "Week 3 smoke test",
+    "score": 253,
+    "playerId": "week03-dong-cdabf864e134",
+    "updateId": "week03-dong-6c4ddea148cc",
+    "updatedAt": 1797852506599
+  },
+  "api": {
+    "method": "GET",
+    "route": "/leaderboard",
+    "authorization": "AWS_IAM",
+    "status": 200,
+    "body": {
+      "topPlayers": [
+        {
+          "rank": 1,
+          "playerId": "pitr-1221-153235",
+          "playerName": "PITR test",
+          "score": 254,
+          "updatedAt": 1797867379600,
+          "updateId": "pitr-1221-153235"
+        },
+        {
+          "rank": 2,
+          "playerId": "week03-dong-cdabf864e134",
+          "playerName": "Week 3 smoke test",
+          "score": 253,
+          "updatedAt": 1797852506599,
+          "updateId": "week03-dong-6c4ddea148cc"
+        },
+        {
+          "rank": 3,
+          "playerId": "week03-dong-93e9446266f0",
+          "playerName": "Week 3 smoke test",
+          "score": 252,
+          "updatedAt": 1797852306287,
+          "updateId": "week03-dong-93e9446266f0"
+        },
+        {
+          "rank": 4,
+          "playerId": "week02-dong-1797386171744",
+          "playerName": "Dong Week 2 Test",
+          "score": 251,
+          "updatedAt": 1797386171744,
+          "updateId": "week02-stream-1797386171744"
+        },
+        {
+          "rank": 5,
+          "playerId": "week01-dong-1796890388930",
+          "playerName": "Dong Test",
+          "score": 150,
+          "updatedAt": 1796890388930,
+          "updateId": "write-1796890388930"
+        },
+        {
+          "rank": 6,
+          "playerId": "week02-rank-1797388482230-09",
+          "playerName": "Dong Rank Test 9",
+          "score": 145,
+          "updatedAt": 1797388559544,
+          "updateId": "week02-rank-1797388482230-09-update-3"
+        },
+        {
+          "rank": 7,
+          "playerId": "week02-rank-1797388482230-01",
+          "playerName": "Dong Rank Test 1",
+          "score": 140,
+          "updatedAt": 1797388482230,
+          "updateId": "week02-rank-1797388482230-01-insert"
+        },
+        {
+          "rank": 8,
+          "playerId": "week02-rank-1797388482230-02",
+          "playerName": "Dong Rank Test 2",
+          "score": 130,
+          "updatedAt": 1797388482231,
+          "updateId": "week02-rank-1797388482230-02-insert"
+        },
+        {
+          "rank": 9,
+          "playerId": "week02-rank-1797388482230-03",
+          "playerName": "Dong Rank Test 3",
+          "score": 120,
+          "updatedAt": 1797388482232,
+          "updateId": "week02-rank-1797388482230-03-insert"
+        },
+        {
+          "rank": 10,
+          "playerId": "week02-rank-1797388482230-04",
+          "playerName": "Dong Rank Test 4",
+          "score": 110,
+          "updatedAt": 1797388482233,
+          "updateId": "week02-rank-1797388482230-04-insert"
+        }
+      ],
+      "generatedAt": 1797867445913
+    }
+  },
+  "probe": {
+    "playerId": "pitr-1221-153235",
+    "playerName": "PITR test",
+    "score": 254,
+    "updateId": "pitr-1221-153235",
+    "updatedAt": 1797867379600
+  },
+  "expectedRanks": [
+    [
+      "pitr-1221-153235",
+      254,
+      "pitr-1221-153235"
+    ],
+    [
+      "week03-dong-cdabf864e134",
+      253,
+      "week03-dong-6c4ddea148cc"
+    ],
+    [
+      "week03-dong-93e9446266f0",
+      252,
+      "week03-dong-93e9446266f0"
+    ],
+    [
+      "week02-dong-1797386171744",
+      251,
+      "week02-stream-1797386171744"
+    ],
+    [
+      "week01-dong-1796890388930",
+      150,
+      "write-1796890388930"
+    ],
+    [
+      "week02-rank-1797388482230-09",
+      145,
+      "week02-rank-1797388482230-09-update-3"
+    ],
+    [
+      "week02-rank-1797388482230-01",
+      140,
+      "week02-rank-1797388482230-01-insert"
+    ],
+    [
+      "week02-rank-1797388482230-02",
+      130,
+      "week02-rank-1797388482230-02-insert"
+    ],
+    [
+      "week02-rank-1797388482230-03",
+      120,
+      "week02-rank-1797388482230-03-insert"
+    ],
+    [
+      "week02-rank-1797388482230-04",
+      110,
+      "week02-rank-1797388482230-04-insert"
+    ]
+  ],
+  "sourceChecks": {
+    "markerUnchanged": true,
+    "drillProbeAbsent": true,
+    "sourceGlobalUnchanged": true
+  },
+  "restoreSeconds": 211.742,
+  "rtoSeconds": 294.645,
+  "status": "Verified",
+  "postcheck": {
+    "checkedAtUtc": "2026-12-21T15:38:49.982102+00:00",
+    "restoredTableStatus": "ACTIVE",
+    "restoredStreamViewType": "NEW_AND_OLD_IMAGES",
+    "restoreSummary": null,
+    "tags": [
+      {
+        "Key": "Project",
+        "Value": "aws-realtime-game-leaderboard"
+      },
+      {
+        "Key": "Owner",
+        "Value": "24110202"
+      },
+      {
+        "Key": "Purpose",
+        "Value": "PITR-drill"
+      }
+    ],
+    "trialMappingBeforeStop": {
+      "UUID": "88bd1929-2602-4454-b37b-7a68835cb045",
+      "State": "Enabled",
+      "LastProcessingResult": "OK",
+      "BatchSize": 10,
+      "ParallelizationFactor": 1
+    },
+    "unsignedApiStatus": 403,
+    "sourceMappingState": "Enabled",
+    "writerReservedConcurrency": 1,
+    "readerReservedConcurrency": 1,
+    "cleanup": {
+      "atUtc": "2026-12-21T15:39:28.996375+00:00",
+      "drillMappingState": "Disabled",
+      "sourceMappingState": "Enabled",
+      "remainingDrillResources": [
+        "scores",
+        "leaderboard",
+        "writer",
+        "reader",
+        "apiId",
+        "mappingUuid"
+      ]
+    }
+  }
+}
