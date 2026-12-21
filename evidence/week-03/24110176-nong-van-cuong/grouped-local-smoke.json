@@ -1,0 +1,54 @@
+{
+  "runId": "514b6b48c37b",
+  "accountId": "local-mock",
+  "region": "us-east-1",
+  "table": "Scores",
+  "method": "TransactWriteItems",
+  "playerPrefix": "W3-CHECK",
+  "startedAtUtc": "2026-12-21T06:45:04.126523+00:00",
+  "endedAtUtc": "2026-12-21T06:45:04.165329+00:00",
+  "elapsedSeconds": 0.039,
+  "windowSeconds": 0.08,
+  "sendScheduleSeconds": 0.05,
+  "configuredPlayers": 12,
+  "transactionsScheduled": 4,
+  "updatesPerTransaction": 4,
+  "scheduled": 16,
+  "attempted": 16,
+  "notSent": 0,
+  "successful": 16,
+  "successfulWithinWindow": 16,
+  "successfulAfterWindow": 0,
+  "errorsByCode": {},
+  "failed": 0,
+  "configuredSamples": 2,
+  "playersWithSuccessfulWrites": 12,
+  "successfulByUtcMinuteMs": {
+    "1797835500000": 16
+  },
+  "probes": [
+    {
+      "playerId": "W3-CHECK-0011",
+      "playerName": "Simulated Player 0011",
+      "score": 40000,
+      "updateId": "load-w3-probe-514b6b48c37b-1",
+      "probe": true,
+      "status": "ok",
+      "writeStartedAtMs": 1797835504139,
+      "writeAcknowledgedAtMs": 1797835504139,
+      "acknowledgedWithinWindow": true
+    },
+    {
+      "playerId": "W3-CHECK-0012",
+      "playerName": "Simulated Player 0012",
+      "score": 40001,
+      "updateId": "load-w3-probe-514b6b48c37b-2",
+      "probe": true,
+      "status": "ok",
+      "writeStartedAtMs": 1797835504164,
+      "writeAcknowledgedAtMs": 1797835504164,
+      "acknowledgedWithinWindow": true
+    }
+  ],
+  "environment": "local mock, no DynamoDB requests"
+}
