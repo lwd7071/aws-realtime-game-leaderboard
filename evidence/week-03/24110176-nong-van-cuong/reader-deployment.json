@@ -1,0 +1,12 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-21T11:14:45.924154+00:00",
+  "sourceCommit": "aba7e6e",
+  "previousSha": "gUAraYH/BeV42GIdbxB8gvSvbFqTahHM0d1S/ff6VNs=",
+  "deployedSha": "+uTbpVTx1XN2HwLZ4yIrGKpKynQK5LGh4kwzkZVtHUM=",
+  "version": "$LATEST",
+  "status": "Successful",
+  "httpStatus": 200,
+  "players": 10
+}
