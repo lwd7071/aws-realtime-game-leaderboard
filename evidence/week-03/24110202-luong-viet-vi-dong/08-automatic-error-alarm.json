@@ -1,0 +1,65 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "function": "update-leaderboard-pitr-1221-153235",
+  "functionRole": "arn:aws:iam::975050045618:role/LabRole",
+  "streamMappingState": "Disabled",
+  "alarm": "update-leaderboard-pitr-1221-153235-auto-errors-155225",
+  "startedAtUtc": "2026-12-21 15:52:25.790973+00:00",
+  "snsTopic": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+  "criterion": {
+    "namespace": "AWS/Lambda",
+    "metric": "Errors",
+    "statistic": "Sum",
+    "periodSeconds": 60,
+    "threshold": 1,
+    "evaluationPeriods": 1,
+    "datapointsToAlarm": 1,
+    "treatMissingData": "notBreaching"
+  },
+  "stateBefore": "OK",
+  "errorInvocation": {
+    "sentAtUtc": "2026-12-21 15:53:38.834475+00:00",
+    "errorType": "KeyError",
+    "functionError": "Unhandled"
+  },
+  "stateDuring": "ALARM",
+  "metric": {
+    "Timestamp": "2026-12-21 15:53:00+00:00",
+    "Sum": 1,
+    "Unit": "Count"
+  },
+  "alarmTransition": {
+    "AlarmName": "update-leaderboard-pitr-1221-153235-auto-errors-155225",
+    "AlarmType": "MetricAlarm",
+    "Timestamp": "2026-12-21 15:54:37.312000+00:00",
+    "HistoryItemType": "StateUpdate",
+    "HistorySummary": "Alarm updated from OK to ALARM",
+    "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-21T15:53:37.310+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-21T15:52:00.000+0000\"}]}},\"newState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"Threshold Crossed: 1 out of the last 1 datapoints [1.0 (21/12/26 15:53:00)] was greater than or equal to the threshold (1.0) (minimum 1 datapoint for OK -> ALARM transition).\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-21T15:54:37.311+0000\",\"startDate\":\"2026-12-21T15:53:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[1.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-21T15:53:00.000+0000\",\"sampleCount\":1.0,\"value\":1.0}]}}}"
+  },
+  "snsAction": {
+    "AlarmName": "update-leaderboard-pitr-1221-153235-auto-errors-155225",
+    "AlarmType": "MetricAlarm",
+    "Timestamp": "2026-12-21 15:54:37.363000+00:00",
+    "HistoryItemType": "Action",
+    "HistorySummary": "Successfully executed action arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+    "HistoryData": "{\"actionState\":\"Succeeded\",\"stateUpdateTimestamp\":1797868477312,\"notificationResource\":\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\",\"publishedMessage\":\"{\\\"default\\\":\\\"{\\\\\\\"AlarmName\\\\\\\":\\\\\\\"update-leaderboard-pitr-1221-153235-auto-errors-155225\\\\\\\",\\\\\\\"AlarmDescription\\\\\\\":\\\\\\\"Week 3 trial. Detect one genuine error on the isolated PITR writer.\\\\\\\",\\\\\\\"AWSAccountId\\\\\\\":\\\\\\\"975050045618\\\\\\\",\\\\\\\"AlarmConfigurationUpdatedTimestamp\\\\\\\":\\\\\\\"2026-12-21T15:52:25.939+0000\\\\\\\",\\\\\\\"NewStateValue\\\\\\\":\\\\\\\"ALARM\\\\\\\",\\\\\\\"NewStateReason\\\\\\\":\\\\\\\"Threshold Crossed: 1 out of the last 1 datapoints [1.0 (21/12/26 15:53:00)] was greater than or equal to the threshold (1.0) (minimum 1 datapoint for OK -> ALARM transition).\\\\\\\",\\\\\\\"StateChangeTime\\\\\\\":\\\\\\\"2026-12-21T15:54:37.312+0000\\\\\\\",\\\\\\\"Region\\\\\\\":\\\\\\\"US East (N. Virginia)\\\\\\\",\\\\\\\"AlarmArn\\\\\\\":\\\\\\\"arn:aws:cloudwatch:us-east-1:975050045618:alarm:update-leaderboard-pitr-1221-153235-auto-errors-155225\\\\\\\",\\\\\\\"OldStateValue\\\\\\\":\\\\\\\"OK\\\\\\\",\\\\\\\"ActionExecutedAfterMuteWindow\\\\\\\":false,\\\\\\\"OKActions\\\\\\\":[],\\\\\\\"AlarmActions\\\\\\\":[\\\\\\\"arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms\\\\\\\"],\\\\\\\"InsufficientDataActions\\\\\\\":[],\\\\\\\"Trigger\\\\\\\":{\\\\\\\"MetricName\\\\\\\":\\\\\\\"Errors\\\\\\\",\\\\\\\"Namespace\\\\\\\":\\\\\\\"AWS/Lambda\\\\\\\",\\\\\\\"StatisticType\\\\\\\":\\\\\\\"Statistic\\\\\\\",\\\\\\\"Statistic\\\\\\\":\\\\\\\"SUM\\\\\\\",\\\\\\\"Unit\\\\\\\":null,\\\\\\\"Dimensions\\\\\\\":[{\\\\\\\"value\\\\\\\":\\\\\\\"update-leaderboard-pitr-1221-153235\\\\\\\",\\\\\\\"name\\\\\\\":\\\\\\\"FunctionName\\\\\\\"}],\\\\\\\"Period\\\\\\\":60,\\\\\\\"EvaluationPeriods\\\\\\\":1,\\\\\\\"DatapointsToAlarm\\\\\\\":1,\\\\\\\"ComparisonOperator\\\\\\\":\\\\\\\"GreaterThanOrEqualToThreshold\\\\\\\",\\\\\\\"Threshold\\\\\\\":1.0,\\\\\\\"TreatMissingData\\\\\\\":\\\\\\\"notBreaching\\\\\\\",\\\\\\\"EvaluateLowSampleCountPercentile\\\\\\\":\\\\\\\"\\\\\\\"}}\\\",\\\"sms\\\":\\\"ALARM: \\\\\\\"update-leaderboard-pitr-1221-153235-auto-errors-155225\\\\\\\" in US East (N. Virginia)\\\",\\\"email\\\":\\\"You are receiving this email because your Amazon CloudWatch Alarm \\\\\\\"update-leaderboard-pitr-1221-153235-auto-errors-155225\\\\\\\" in the US East (N. Virginia) region has entered the ALARM state, because \\\\\\\"Threshold Crossed: 1 out of the last 1 datapoints [1.0 (21/12/26 15:53:00)] was greater than or equal to the threshold (1.0) (minimum 1 datapoint for OK -> ALARM transition).\\\\\\\" at \\\\\\\"Monday 21 December, 2026 15:54:37 UTC\\\\\\\".\\\\n\\\\nView this alarm in the AWS Management Console:\\\\nhttps://us-east-1.console.aws.amazon.com/cloudwatch/deeplink.js?region=us-east-1#alarmsV2:alarm/update-leaderboard-pitr-1221-153235-auto-errors-155225\\\\n\\\\nAlarm Details:\\\\n- Name:                       update-leaderboard-pitr-1221-153235-auto-errors-155225\\\\n- Description:                Week 3 trial. Detect one genuine error on the isolated PITR writer.\\\\n- State Change:               OK -> ALARM\\\\n- Reason for State Change:    Threshold Crossed: 1 out of the last 1 datapoints [1.0 (21/12/26 15:53:00)] was greater than or equal to the threshold (1.0) (minimum 1 datapoint for OK -> ALARM transition).\\\\n- Timestamp:                  Monday 21 December, 2026 15:54:37 UTC\\\\n- AWS Account:                975050045618\\\\n- Alarm Arn:                  arn:aws:cloudwatch:us-east-1:975050045618:alarm:update-leaderboard-pitr-1221-153235-auto-errors-155225\\\\n\\\\nThreshold:\\\\n- The alarm is in the ALARM state when the metric is GreaterThanOrEqualToThreshold 1.0 for at least 1 of the last 1 period(s) of 60 seconds. \\\\n\\\\nMonitored Metric:\\\\n- MetricNamespace:                     AWS/Lambda\\\\n- MetricName:                          Errors\\\\n- Dimensions:                          [FunctionName = update-leaderboard-pitr-1221-153235]\\\\n- Period:                              60 seconds\\\\n- Statistic:                           Sum\\\\n- Unit:                                not specified\\\\n- TreatMissingData:                    notBreaching\\\\n\\\\n\\\\nState Change Actions:\\\\n- OK: \\\\n- ALARM: [arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms]\\\\n- INSUFFICIENT_DATA: \\\\n\\\"}\",\"error\":null,\"muteWindowEndTimestamp\":null}"
+  },
+  "secondsToAlarm": 58.478,
+  "controlInvocation": {
+    "completedAtUtc": "2026-12-21 15:54:40.169046+00:00",
+    "result": "Success"
+  },
+  "recoveryTransition": {
+    "AlarmName": "update-leaderboard-pitr-1221-153235-auto-errors-155225",
+    "AlarmType": "MetricAlarm",
+    "Timestamp": "2026-12-21 15:56:37.310000+00:00",
+    "HistoryItemType": "StateUpdate",
+    "HistorySummary": "Alarm updated from ALARM to OK",
+    "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"Threshold Crossed: 1 out of the last 1 datapoints [1.0 (21/12/26 15:53:00)] was greater than or equal to the threshold (1.0) (minimum 1 datapoint for OK -> ALARM transition).\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-21T15:54:37.311+0000\",\"startDate\":\"2026-12-21T15:53:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[1.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-21T15:53:00.000+0000\",\"sampleCount\":1.0,\"value\":1.0}]}},\"newState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: 1 out of the last 1 datapoints [0.0 (21/12/26 15:54:00)] was not greater than or equal to the threshold (1.0) (minimum 1 datapoint for ALARM -> OK transition).\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-21T15:56:37.309+0000\",\"startDate\":\"2026-12-21T15:54:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[0.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-21T15:54:00.000+0000\",\"sampleCount\":1.0,\"value\":0.0}]}}}"
+  },
+  "stateAfter": "OK",
+  "status": "Verified",
+  "actionsEnabledAfterTest": false,
+  "finishedAtUtc": "2026-12-21 15:56:41.568768+00:00"
+}
