@@ -75,6 +75,9 @@ def lambda_handler(event, context):
         **batch_log,
         "status": "updated",
         "topCount": len(top_players),
+        "topUpdateIds": [
+            player["updateId"] for player in top_players if player["updateId"] is not None
+        ],
         "generatedAt": generated_at,
         "durationMs": round((perf_counter() - started_at) * 1000, 2),
     }))

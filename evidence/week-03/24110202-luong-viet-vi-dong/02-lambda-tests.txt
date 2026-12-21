@@ -1,0 +1,8 @@
+test_reads_all_pages_before_selecting_top_ten (test_lambda_function.UpdateLeaderboardTests.test_reads_all_pages_before_selecting_top_ten) ... ok
+test_stale_record_replayed_after_score_change_keeps_current_score (test_lambda_function.UpdateLeaderboardTests.test_stale_record_replayed_after_score_change_keeps_current_score) ... ok
+test_tie_at_tenth_place_uses_ascending_player_id (test_lambda_function.UpdateLeaderboardTests.test_tie_at_tenth_place_uses_ascending_player_id) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK

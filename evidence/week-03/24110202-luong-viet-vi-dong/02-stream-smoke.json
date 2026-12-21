@@ -1,0 +1,48 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "writeAtUtc": "2026-12-21T11:28:26.617717+00:00",
+  "codeSha256": "WMcWSzCjyMbfi+CumdB6mq+bjEHCSmG7Z9R7FJGJicg=",
+  "scoreWrite": {
+    "playerId": "week03-dong-cdabf864e134",
+    "playerName": "Week 3 smoke test",
+    "score": 253,
+    "updateId": "week03-dong-6c4ddea148cc",
+    "updatedAt": 1797852506599
+  },
+  "globalRead": {
+    "leaderboardId": "GLOBAL",
+    "generatedAt": 1797852507066,
+    "playerId": "week03-dong-cdabf864e134",
+    "score": 253,
+    "rank": 1,
+    "updateId": "week03-dong-6c4ddea148cc"
+  },
+  "cloudWatch": {
+    "timestamp": 1797852507106,
+    "stream": "2026/12/21/[$LATEST]b1053254f9b24d65872bfa36c0937dec",
+    "event": {
+      "requestId": "28f191a6-1ef6-4e8f-9a47-0726d7100ce9",
+      "recordCount": 1,
+      "eventCounts": {
+        "MODIFY": 1
+      },
+      "status": "updated",
+      "topCount": 10,
+      "topUpdateIds": [
+        "week03-dong-6c4ddea148cc",
+        "week03-dong-93e9446266f0",
+        "week02-stream-1797386171744",
+        "write-1796890388930",
+        "week02-rank-1797388482230-09-update-3",
+        "week02-rank-1797388482230-01-insert",
+        "week02-rank-1797388482230-02-insert",
+        "week02-rank-1797388482230-03-insert",
+        "week02-rank-1797388482230-04-insert",
+        "week02-rank-1797388482230-05-insert"
+      ],
+      "generatedAt": 1797852507066,
+      "durationMs": 88.98
+    }
+  }
+}

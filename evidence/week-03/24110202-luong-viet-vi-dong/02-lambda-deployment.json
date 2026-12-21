@@ -1,0 +1,17 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-21T11:24:24.033509+00:00",
+  "previousCodeSha256": "XBG7X7qQSVX+J+FW64xqjj8AXf9ILji4XjUIqRfn7dQ=",
+  "sourceSha256": "f9d423d704b141f84aacc7acc397300dbdc3c786e9f0be0e5baf8588e0736926",
+  "deployment": {
+    "FunctionName": "update-leaderboard",
+    "Role": "arn:aws:iam::975050045618:role/LabRole",
+    "Runtime": "python3.12",
+    "RevisionId": "e6e7fe56-f3ae-4c4b-95a2-c870200eb45d",
+    "CodeSha256": "WMcWSzCjyMbfi+CumdB6mq+bjEHCSmG7Z9R7FJGJicg=",
+    "State": "Active",
+    "LastUpdateStatus": "Successful",
+    "LastModified": "2026-12-21T11:24:19.000+0000"
+  }
+}
