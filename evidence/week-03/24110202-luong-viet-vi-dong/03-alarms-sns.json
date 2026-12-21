@@ -1,0 +1,118 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-21T11:28:09.073474+00:00",
+  "snsTopicArn": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+  "snsTags": [
+    {
+      "Key": "Project",
+      "Value": "aws-realtime-game-leaderboard"
+    },
+    {
+      "Key": "Owner",
+      "Value": "24110202"
+    }
+  ],
+  "subscriptions": [],
+  "alarms": [
+    {
+      "AlarmName": "game-leaderboard-update-leaderboard-alarms-Errors",
+      "AlarmArn": "arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-Errors",
+      "MetricName": "Errors",
+      "Statistic": "Sum",
+      "Period": 60,
+      "Threshold": 1.0,
+      "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+      "EvaluationPeriods": 1,
+      "DatapointsToAlarm": 1,
+      "TreatMissingData": "notBreaching",
+      "ActionsEnabled": true,
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms"
+      ],
+      "Dimensions": [
+        {
+          "Name": "FunctionName",
+          "Value": "update-leaderboard"
+        }
+      ],
+      "StateValue": "OK",
+      "Tags": [
+        {
+          "Key": "Project",
+          "Value": "aws-realtime-game-leaderboard"
+        },
+        {
+          "Key": "Owner",
+          "Value": "24110202"
+        }
+      ]
+    },
+    {
+      "AlarmName": "game-leaderboard-update-leaderboard-alarms-IteratorAge",
+      "AlarmArn": "arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-IteratorAge",
+      "MetricName": "IteratorAge",
+      "Statistic": "Maximum",
+      "Period": 60,
+      "Threshold": 5000.0,
+      "ComparisonOperator": "GreaterThanThreshold",
+      "EvaluationPeriods": 3,
+      "DatapointsToAlarm": 2,
+      "TreatMissingData": "missing",
+      "ActionsEnabled": true,
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms"
+      ],
+      "Dimensions": [
+        {
+          "Name": "FunctionName",
+          "Value": "update-leaderboard"
+        }
+      ],
+      "StateValue": "INSUFFICIENT_DATA",
+      "Tags": [
+        {
+          "Key": "Project",
+          "Value": "aws-realtime-game-leaderboard"
+        },
+        {
+          "Key": "Owner",
+          "Value": "24110202"
+        }
+      ]
+    },
+    {
+      "AlarmName": "game-leaderboard-update-leaderboard-alarms-Throttles",
+      "AlarmArn": "arn:aws:cloudwatch:us-east-1:975050045618:alarm:game-leaderboard-update-leaderboard-alarms-Throttles",
+      "MetricName": "Throttles",
+      "Statistic": "Sum",
+      "Period": 60,
+      "Threshold": 1.0,
+      "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+      "EvaluationPeriods": 1,
+      "DatapointsToAlarm": 1,
+      "TreatMissingData": "notBreaching",
+      "ActionsEnabled": true,
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms"
+      ],
+      "Dimensions": [
+        {
+          "Name": "FunctionName",
+          "Value": "update-leaderboard"
+        }
+      ],
+      "StateValue": "OK",
+      "Tags": [
+        {
+          "Key": "Project",
+          "Value": "aws-realtime-game-leaderboard"
+        },
+        {
+          "Key": "Owner",
+          "Value": "24110202"
+        }
+      ]
+    }
+  ]
+}
