@@ -1,0 +1,86 @@
+{
+  "checkedAtUtc": "2026-12-21T06:43:55.125673+00:00",
+  "sourceCommit": "aba7e6ef9d16fa144767c670ed728a07170f363e",
+  "localMockedDynamoDB": {
+    "empty": {
+      "status": 200,
+      "response": {
+        "topPlayers": [],
+        "generatedAt": null
+      }
+    },
+    "missingUpdatedAt": {
+      "status": 200,
+      "response": {
+        "topPlayers": [
+          {
+            "rank": 1,
+            "playerId": "CHECK",
+            "playerName": "Fixture",
+            "score": 10,
+            "updatedAt": null,
+            "updateId": "test"
+          }
+        ],
+        "generatedAt": 1000
+      }
+    },
+    "nullUpdatedAt": {
+      "status": 200,
+      "response": {
+        "topPlayers": [
+          {
+            "rank": 1,
+            "playerId": "CHECK",
+            "playerName": "Fixture",
+            "score": 10,
+            "updatedAt": null,
+            "updateId": "test"
+          }
+        ],
+        "generatedAt": null
+      }
+    },
+    "integerUpdatedAt": {
+      "status": 200,
+      "response": {
+        "topPlayers": [
+          {
+            "rank": 1,
+            "playerId": "CHECK",
+            "playerName": "Fixture",
+            "score": 10,
+            "updatedAt": 1234,
+            "updateId": "test"
+          }
+        ],
+        "generatedAt": null
+      }
+    }
+  },
+  "live": {
+    "api": {
+      "status": 500,
+      "allowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+      "body": "{\"message\":\"Internal Server Error\"}"
+    },
+    "corsPreflight": {
+      "status": 204,
+      "allowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+      "body": ""
+    },
+    "s3AnonymousGet": {
+      "status": 403,
+      "allowOrigin": null,
+      "body": null
+    }
+  },
+  "notVerified": [
+    "deployed Lambda version",
+    "signed S3 GET",
+    "S3 block public access",
+    "live empty and missing timestamp fixtures",
+    "reserved concurrency",
+    "website updateId before and after"
+  ]
+}
