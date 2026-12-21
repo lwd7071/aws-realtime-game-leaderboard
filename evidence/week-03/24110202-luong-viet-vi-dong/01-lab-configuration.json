@@ -1,0 +1,159 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-21T11:27:03.703094+00:00",
+  "lambda": {
+    "FunctionName": "update-leaderboard",
+    "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+    "Role": "arn:aws:iam::975050045618:role/LabRole",
+    "Runtime": "python3.12",
+    "Handler": "lambda_function.lambda_handler",
+    "State": "Active",
+    "LastUpdateStatus": "Successful",
+    "CodeSha256": "WMcWSzCjyMbfi+CumdB6mq+bjEHCSmG7Z9R7FJGJicg=",
+    "RevisionId": "e6e7fe56-f3ae-4c4b-95a2-c870200eb45d",
+    "ReservedConcurrentExecutions": 1,
+    "Tags": {
+      "Owner": "24110202",
+      "Project": "aws-realtime-game-leaderboard"
+    }
+  },
+  "role": {
+    "RoleName": "LabRole",
+    "Arn": "arn:aws:iam::975050045618:role/LabRole"
+  },
+  "Scores": {
+    "TableStatus": "ACTIVE",
+    "TableArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores",
+    "KeySchema": [
+      {
+        "AttributeName": "playerId",
+        "KeyType": "HASH"
+      }
+    ],
+    "StreamSpecification": {
+      "StreamEnabled": true,
+      "StreamViewType": "NEW_AND_OLD_IMAGES"
+    },
+    "LatestStreamArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+    "Tags": [
+      {
+        "Key": "Project",
+        "Value": "aws-realtime-game-leaderboard"
+      },
+      {
+        "Key": "Owner",
+        "Value": "24110202"
+      }
+    ]
+  },
+  "Leaderboard": {
+    "TableStatus": "ACTIVE",
+    "TableArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Leaderboard",
+    "KeySchema": [
+      {
+        "AttributeName": "leaderboardId",
+        "KeyType": "HASH"
+      }
+    ],
+    "StreamSpecification": null,
+    "LatestStreamArn": null,
+    "Tags": [
+      {
+        "Key": "Project",
+        "Value": "aws-realtime-game-leaderboard"
+      },
+      {
+        "Key": "Owner",
+        "Value": "24110202"
+      }
+    ]
+  },
+  "mappings": [
+    {
+      "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+      "State": "Enabled",
+      "BatchSize": 10,
+      "ParallelizationFactor": 1,
+      "MaximumBatchingWindowInSeconds": 1,
+      "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+      "LastProcessingResult": "OK"
+    }
+  ],
+  "week2Baseline": {
+    "startUtc": "2026-12-16T02:30:00+00:00",
+    "endUtc": "2026-12-16T02:43:00+00:00",
+    "periodSeconds": 60,
+    "data": {
+      "IteratorAge": [
+        {
+          "Timestamp": "2026-12-16 02:34:00+00:00",
+          "Maximum": 2485.0,
+          "Unit": "Milliseconds"
+        },
+        {
+          "Timestamp": "2026-12-16 02:35:00+00:00",
+          "Maximum": 1308.0,
+          "Unit": "Milliseconds"
+        },
+        {
+          "Timestamp": "2026-12-16 02:36:00+00:00",
+          "Maximum": 1118.0,
+          "Unit": "Milliseconds"
+        }
+      ],
+      "Errors": [
+        {
+          "Timestamp": "2026-12-16 02:34:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        },
+        {
+          "Timestamp": "2026-12-16 02:35:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        },
+        {
+          "Timestamp": "2026-12-16 02:36:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        },
+        {
+          "Timestamp": "2026-12-16 02:40:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        }
+      ],
+      "Throttles": [
+        {
+          "Timestamp": "2026-12-16 02:34:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        },
+        {
+          "Timestamp": "2026-12-16 02:35:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        },
+        {
+          "Timestamp": "2026-12-16 02:36:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        },
+        {
+          "Timestamp": "2026-12-16 02:40:00+00:00",
+          "Sum": 0.0,
+          "Unit": "Count"
+        }
+      ]
+    }
+  },
+  "previousMapping": {
+    "State": "Disabled",
+    "StateTransitionReason": "Unrecoverable error",
+    "LastModified": "2026-12-16T11:14:00+00:00",
+    "BatchSize": 10,
+    "ParallelizationFactor": 1,
+    "LastProcessingResult": "PROBLEM: User: arn:aws:sts::975050045618:assumed-role/LabRole/awslambda_699_20261216111453787 is not authorized to perform: dynamodb:DescribeStream on resource: arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154 with an explicit deny in a service control policy"
+  }
+}
