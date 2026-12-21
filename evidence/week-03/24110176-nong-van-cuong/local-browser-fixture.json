@@ -1,0 +1,10 @@
+{
+  "testedAtUtc": "2026-12-21T11:12:17.465480+00:00",
+  "environment": "Local Chrome with mocked API response; no AWS writes or S3 access. Timing is synthetic and excluded from Lab measurements.",
+  "chromeVersion": "159.0.8154.108",
+  "fixture": "api-s3-retest.json, first player updatedAt set to null and updateId replaced",
+  "initialRows": 10,
+  "observedUpdateId": "load-w3-probe-local-1",
+  "rowsForProbeAfterTwoRefreshes": 1,
+  "csvParsed": true
+}
