@@ -1,0 +1,21 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-21T11:28:09.073474+00:00",
+  "tableName": "Scores",
+  "before": {
+    "ContinuousBackupsStatus": "ENABLED",
+    "PointInTimeRecoveryDescription": {
+      "PointInTimeRecoveryStatus": "DISABLED"
+    }
+  },
+  "after": {
+    "ContinuousBackupsStatus": "ENABLED",
+    "PointInTimeRecoveryDescription": {
+      "PointInTimeRecoveryStatus": "ENABLED",
+      "RecoveryPeriodInDays": 14,
+      "EarliestRestorableDateTime": "2026-12-21 11:21:56+00:00",
+      "LatestRestorableDateTime": "2026-12-21 11:23:09.648000+00:00"
+    }
+  }
+}
