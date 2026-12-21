@@ -1,0 +1,10 @@
+{
+  "checkedAtUtc": "2026-12-21T14:32:07.385785+00:00",
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "topicArn": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+  "protocol": "email",
+  "endpoint": "[redacted]@student.hcmute.edu.vn",
+  "status": "Confirmed",
+  "subscriptionArn": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms:095dc647-0e4d-4cb6-86ae-cec53b03a821"
+}
