@@ -1,0 +1,67 @@
+{
+  "runId": "e8a5d6f0801c",
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "table": "Scores",
+  "method": "TransactWriteItems",
+  "playerPrefix": "W3-CUONG-SMOKE21",
+  "startedAtUtc": "2026-12-21T11:16:15.769168+00:00",
+  "endedAtUtc": "2026-12-21T11:16:21.382489+00:00",
+  "elapsedSeconds": 5.613,
+  "windowSeconds": 10.0,
+  "sendScheduleSeconds": 8.0,
+  "configuredPlayers": 20,
+  "transactionsScheduled": 3,
+  "updatesPerTransaction": 10,
+  "scheduled": 30,
+  "attempted": 30,
+  "notSent": 0,
+  "successful": 30,
+  "successfulWithinWindow": 30,
+  "successfulAfterWindow": 0,
+  "errorsByCode": {},
+  "failed": 0,
+  "configuredSamples": 2,
+  "playersWithSuccessfulWrites": 20,
+  "successfulByUtcMinuteMs": {
+    "1797851760000": 30
+  },
+  "probes": [
+    {
+      "playerId": "W3-CUONG-SMOKE21-0019",
+      "playerName": "Simulated Player 0019",
+      "score": 40000,
+      "updateId": "load-w3-probe-e8a5d6f0801c-1",
+      "probe": true,
+      "status": "ok",
+      "writeStartedAtMs": 1797851775769,
+      "writeAcknowledgedAtMs": 1797851777361,
+      "acknowledgedWithinWindow": true
+    },
+    {
+      "playerId": "W3-CUONG-SMOKE21-0020",
+      "playerName": "Simulated Player 0020",
+      "score": 40001,
+      "updateId": "load-w3-probe-e8a5d6f0801c-2",
+      "probe": true,
+      "status": "ok",
+      "writeStartedAtMs": 1797851781102,
+      "writeAcknowledgedAtMs": 1797851781381,
+      "acknowledgedWithinWindow": true
+    }
+  ],
+  "commandArgs": {
+    "region": "us-east-1",
+    "table": "Scores",
+    "account": "992382616879",
+    "player_prefix": "W3-CUONG-SMOKE21",
+    "players": 20,
+    "updates": 30,
+    "batch_size": 10,
+    "workers": 24,
+    "window": 10.0,
+    "tail": 2,
+    "samples": 2,
+    "probe_score": 40000
+  }
+}

@@ -1,0 +1,12 @@
+metric,timestampUtc,value,queryStatus
+writes,2026-12-21T18:16:00+07:00,30.0,Complete
+latency,2026-12-21T18:16:00+07:00,4240.430017816646,Complete
+samples,2026-12-21T18:16:00+07:00,2.0,Complete
+freshness,2026-12-21T18:16:00+07:00,329.0,Complete
+iterator,2026-12-21T18:16:00+07:00,8271.0,Complete
+reader_errors,2026-12-21T18:16:00+07:00,0.0,Complete
+reader_throttles,2026-12-21T18:16:00+07:00,0.0,Complete
+reader_invocations,2026-12-21T18:16:00+07:00,36.0,Complete
+writer_errors,2026-12-21T18:16:00+07:00,0.0,Complete
+writer_throttles,2026-12-21T18:16:00+07:00,15.0,Complete
+writer_invocations,2026-12-21T18:16:00+07:00,10.0,Complete

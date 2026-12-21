@@ -1,0 +1,27 @@
+{
+  "runId": "e8a5d6f0801c",
+  "receivedWithinTimeout": 2,
+  "timeouts": 0,
+  "invalidClockSamples": 0,
+  "unsuccessfulProbes": 0,
+  "timeoutMs": 30000,
+  "samples": [
+    {
+      "updateId": "load-w3-probe-e8a5d6f0801c-1",
+      "writeStartedAtMs": 1797851775769,
+      "observedAtMs": 1797851780038,
+      "latencyMs": 4269,
+      "freshnessMs": 328
+    },
+    {
+      "updateId": "load-w3-probe-e8a5d6f0801c-2",
+      "writeStartedAtMs": 1797851781102,
+      "observedAtMs": 1797851782038,
+      "latencyMs": 936,
+      "freshnessMs": 329
+    }
+  ],
+  "p95Ms": 4269,
+  "clockNote": "Writer and browser use separate wall clocks. Negative differences are excluded.",
+  "publishedMetricDatums": 5
+}
