@@ -1,0 +1,106 @@
+{
+  "checkedAtUtc": "2026-12-21T11:51:21.955467+00:00",
+  "region": "us-east-1",
+  "accountId": "992382616879",
+  "isolatedResource": "CuongWeek3Check31c62b19",
+  "sourceFunction": "get-leaderboard",
+  "codeSha256": "+uTbpVTx1XN2HwLZ4yIrGKpKynQK5LGh4kwzkZVtHUM=",
+  "tests": [
+    {
+      "case": "empty",
+      "lambdaStatus": 200,
+      "body": {
+        "topPlayers": [],
+        "generatedAt": null
+      },
+      "requestId": "41dac0d0-3f2e-4dc9-ba80-75d075beacbf",
+      "functionUrlHttpStatus": 200
+    },
+    {
+      "case": "missing",
+      "lambdaStatus": 200,
+      "body": {
+        "topPlayers": [
+          {
+            "rank": 1,
+            "playerId": "W3",
+            "playerName": "Week3",
+            "score": 7,
+            "updatedAt": null,
+            "updateId": "missing"
+          }
+        ],
+        "generatedAt": 1797851000000
+      },
+      "requestId": "58c94380-38b1-4f9e-b4e0-c035025302b4",
+      "functionUrlHttpStatus": 200
+    },
+    {
+      "case": "null",
+      "lambdaStatus": 200,
+      "body": {
+        "topPlayers": [
+          {
+            "rank": 1,
+            "playerId": "W3",
+            "playerName": "Week3",
+            "score": 7,
+            "updatedAt": null,
+            "updateId": "null"
+          }
+        ],
+        "generatedAt": 1797851000000
+      },
+      "requestId": "fc422b21-4e36-490f-af31-4675aecb895d",
+      "functionUrlHttpStatus": 200
+    },
+    {
+      "case": "integer",
+      "lambdaStatus": 200,
+      "body": {
+        "topPlayers": [
+          {
+            "rank": 1,
+            "playerId": "W3",
+            "playerName": "Week3",
+            "score": 7,
+            "updatedAt": 1797851000000,
+            "updateId": "integer"
+          }
+        ],
+        "generatedAt": 1797851000000
+      },
+      "requestId": "d8b1612a-694c-4f4a-a6c0-f627b8304856",
+      "functionUrlHttpStatus": 200
+    }
+  ],
+  "tags": {
+    "get-leaderboard": {
+      "Owner": "NongVanCuong",
+      "Project": "GameLeaderboard"
+    },
+    "update-leaderboard": {
+      "Owner": "NongVanCuong",
+      "Project": "GameLeaderboard"
+    },
+    "Scores": {
+      "Project": "GameLeaderboard",
+      "Owner": "NongVanCuong"
+    },
+    "Leaderboard": {
+      "Project": "GameLeaderboard",
+      "Owner": "NongVanCuong"
+    },
+    "s3": {
+      "Project": "GameLeaderboard",
+      "Owner": "NongVanCuong"
+    }
+  },
+  "cleanup": [
+    "iam-url",
+    "function",
+    "table",
+    "test log group"
+  ],
+  "finalApiStatus": 200
+}
