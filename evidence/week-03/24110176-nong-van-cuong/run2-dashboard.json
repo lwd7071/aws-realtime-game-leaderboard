@@ -1,0 +1,207 @@
+{
+  "start": "2026-12-21T11:19:00Z",
+  "end": "2026-12-21T11:22:00Z",
+  "periodOverride": "inherit",
+  "widgets": [
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Ghi th\u00e0nh c\u00f4ng m\u1ed7i ph\u00fat",
+        "metrics": [
+          [
+            "GameLeaderboard/Week3",
+            "SuccessfulWrites",
+            "RunId",
+            "c54f237bf8af",
+            {
+              "stat": "Sum",
+              "label": "writes"
+            }
+          ]
+        ],
+        "view": "timeSeries",
+        "period": 60,
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 0,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "p95 \u0111\u1ebfn website (ms)",
+        "metrics": [
+          [
+            "GameLeaderboard/Week3",
+            "WebsiteLatency",
+            "RunId",
+            "c54f237bf8af",
+            {
+              "stat": "p95",
+              "label": "latency"
+            }
+          ]
+        ],
+        "view": "timeSeries",
+        "period": 60,
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 6,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "S\u1ed1 m\u1eabu \u0111\u1ed9 tr\u1ec5",
+        "metrics": [
+          [
+            "GameLeaderboard/Week3",
+            "WebsiteLatency",
+            "RunId",
+            "c54f237bf8af",
+            {
+              "stat": "SampleCount",
+              "label": "samples"
+            }
+          ]
+        ],
+        "view": "timeSeries",
+        "period": 60,
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 6,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "\u0110\u1ed9 t\u01b0\u01a1i Top 10, c\u1ef1c \u0111\u1ea1i (ms)",
+        "metrics": [
+          [
+            "GameLeaderboard/Week3",
+            "Top10Freshness",
+            "RunId",
+            "c54f237bf8af",
+            {
+              "stat": "Maximum",
+              "label": "freshness"
+            }
+          ]
+        ],
+        "view": "timeSeries",
+        "period": 60,
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 12,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "IteratorAge, c\u1ef1c \u0111\u1ea1i (ms)",
+        "metrics": [
+          [
+            "AWS/Lambda",
+            "IteratorAge",
+            "FunctionName",
+            "update-leaderboard",
+            {
+              "stat": "Maximum",
+              "label": "iterator"
+            }
+          ]
+        ],
+        "view": "timeSeries",
+        "period": 60,
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 12,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Lambda Errors / Throttles / Invocations",
+        "metrics": [
+          [
+            "AWS/Lambda",
+            "Errors",
+            "FunctionName",
+            "get-leaderboard",
+            {
+              "stat": "Sum",
+              "label": "reader_errors"
+            }
+          ],
+          [
+            "AWS/Lambda",
+            "Throttles",
+            "FunctionName",
+            "get-leaderboard",
+            {
+              "stat": "Sum",
+              "label": "reader_throttles"
+            }
+          ],
+          [
+            "AWS/Lambda",
+            "Invocations",
+            "FunctionName",
+            "get-leaderboard",
+            {
+              "stat": "Sum",
+              "label": "reader_invocations"
+            }
+          ],
+          [
+            "AWS/Lambda",
+            "Errors",
+            "FunctionName",
+            "update-leaderboard",
+            {
+              "stat": "Sum",
+              "label": "writer_errors"
+            }
+          ],
+          [
+            "AWS/Lambda",
+            "Throttles",
+            "FunctionName",
+            "update-leaderboard",
+            {
+              "stat": "Sum",
+              "label": "writer_throttles"
+            }
+          ],
+          [
+            "AWS/Lambda",
+            "Invocations",
+            "FunctionName",
+            "update-leaderboard",
+            {
+              "stat": "Sum",
+              "label": "writer_invocations"
+            }
+          ]
+        ],
+        "view": "timeSeries",
+        "period": 60,
+        "region": "us-east-1"
+      }
+    }
+  ]
+}
