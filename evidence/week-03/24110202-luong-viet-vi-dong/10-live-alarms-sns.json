@@ -1,0 +1,79 @@
+{
+  "accountId": "975050045618",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-22T07:23:46.705541+00:00",
+  "topic": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+  "confirmedEmailSubscriptions": 1,
+  "missingAlarms": [],
+  "alarms": [
+    {
+      "AlarmName": "game-leaderboard-update-leaderboard-alarms-Errors",
+      "MetricName": "Errors",
+      "Namespace": "AWS/Lambda",
+      "Dimensions": [
+        {
+          "Name": "FunctionName",
+          "Value": "update-leaderboard"
+        }
+      ],
+      "Statistic": "Sum",
+      "Period": 60,
+      "Threshold": 1,
+      "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+      "EvaluationPeriods": 1,
+      "DatapointsToAlarm": 1,
+      "TreatMissingData": "notBreaching",
+      "StateValue": "OK",
+      "ActionsEnabled": true,
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms"
+      ]
+    },
+    {
+      "AlarmName": "game-leaderboard-update-leaderboard-alarms-IteratorAge",
+      "MetricName": "IteratorAge",
+      "Namespace": "AWS/Lambda",
+      "Dimensions": [
+        {
+          "Name": "FunctionName",
+          "Value": "update-leaderboard"
+        }
+      ],
+      "Statistic": "Maximum",
+      "Period": 60,
+      "Threshold": 5000,
+      "ComparisonOperator": "GreaterThanThreshold",
+      "EvaluationPeriods": 3,
+      "DatapointsToAlarm": 2,
+      "TreatMissingData": "missing",
+      "StateValue": "INSUFFICIENT_DATA",
+      "ActionsEnabled": true,
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms"
+      ]
+    },
+    {
+      "AlarmName": "game-leaderboard-update-leaderboard-alarms-Throttles",
+      "MetricName": "Throttles",
+      "Namespace": "AWS/Lambda",
+      "Dimensions": [
+        {
+          "Name": "FunctionName",
+          "Value": "update-leaderboard"
+        }
+      ],
+      "Statistic": "Sum",
+      "Period": 60,
+      "Threshold": 1,
+      "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+      "EvaluationPeriods": 1,
+      "DatapointsToAlarm": 1,
+      "TreatMissingData": "notBreaching",
+      "StateValue": "OK",
+      "ActionsEnabled": true,
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms"
+      ]
+    }
+  ]
+}
