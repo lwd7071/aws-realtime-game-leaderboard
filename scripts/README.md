@@ -33,3 +33,106 @@ Chạy lại bộ kiểm thử local từ thư mục gốc sau khi cài Boto3.
 ```bash
 python -m unittest discover -s scripts
 ```
+
+## Tái lập thử tải tuần 3
+
+Chạy trên AWS Learner Lab của Cường tại `us-east-1` bằng quyền của phiên CloudShell.
+Kiểm tra API trả HTTP 200, website S3 mở được bằng URL ký sẵn, CORS cho phép origin S3
+và bảng Top 10 tự làm mới trước khi bắt đầu đo. Lưu JSON cấu hình Lambda, trigger, S3
+Block Public Access và hai mức reserved concurrency. Giữ URL ký sẵn trong phiên sử dụng.
+
+### Gửi tải và đọc mẫu
+
+1. Chọn một prefix riêng cho dữ liệu giả lập. Đưa cùng tập người chơi giả lập về mức điểm
+   ban đầu thấp trước mỗi lượt và chờ Streams ổn định. Chọn `PROBE_SCORE` cao hơn Top 10
+   ban đầu. Giữ prefix, điểm probe, số người chơi và lịch gửi giống nhau ở hai lượt chính.
+2. Mở website bằng URL ký sẵn, chờ website đọc được bảng xếp hạng và chạy nội dung
+   `scripts/observe_load.js` trong console trình duyệt. Giữ trang hoạt động trong lúc thử.
+3. Chạy lệnh dưới đây trên CloudShell cho mỗi lượt, đổi `RUN` giữa hai lượt. Với lượt nhỏ,
+   giảm tham số xuống `--players 20 --updates 30 --samples 2`.
+
+```bash
+ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
+RUN=week3-run-1
+PREFIX=W3-CUONG-SIM
+PROBE_SCORE=40000
+python3 scripts/load_grouped.py --account "$ACCOUNT" --player-prefix "$PREFIX" \
+  --players 1000 --updates 1100 --window 60 --samples 20 --probe-score "$PROBE_SCORE" \
+  --output "$RUN-load.json"
+```
+
+4. Chờ ít nhất 30 giây sau khi bộ gửi kết thúc. Chạy `window.exportWeek3Samples()` trên
+   cùng trang để lưu CSV rồi đưa CSV lên CloudShell. Đổi tên CSV theo mã lượt để đối chiếu.
+5. Tổng hợp và xuất số liệu. Dùng `--publish` một lần cho mỗi JSON để tránh đếm trùng
+   thông lượng. Có thể chạy bỏ cờ đó để tính lại p95 local.
+
+```bash
+python3 scripts/measure_load.py "$RUN-load.json" "$RUN-browser.csv" --publish > "$RUN-result.json"
+```
+
+`successfulWithinWindow` đếm các ghi được DynamoDB xác nhận trước hạn 60 giây.
+p95 toàn lượt dùng phương pháp nearest rank trên các mẫu nhìn thấy trong hạn 30 giây.
+Giữ số mẫu không thấy, mẫu có lỗi đồng hồ và probe ghi thất bại. Hai đồng hồ cần cùng giờ UTC
+và được kiểm tra sai lệch trước khi đo. Độ tươi bằng thời điểm trình duyệt quan sát trừ
+`generatedAt` đang hiển thị.
+
+### Dashboard và minh chứng
+
+Điền tên Lambda thực tế trước khi chạy. Sau khi CloudWatch nhận dữ liệu, tạo dashboard
+và xuất metric theo phút trong khung giờ của lượt tải.
+
+```bash
+READER=your-reader-function
+WRITER=your-writer-function
+python3 infra/week3_dashboard.py "$RUN-load.json" --reader "$READER" --writer "$WRITER" > "$RUN-dashboard.json"
+aws cloudwatch put-dashboard --dashboard-name "GameLeaderboard-$RUN" --dashboard-body "file://$RUN-dashboard.json"
+python3 infra/week3_dashboard.py "$RUN-load.json" --reader "$READER" --writer "$WRITER" \
+  --export-csv > "$RUN-cloudwatch.csv"
+```
+
+Đối chiếu các điểm p95 từng phút trên dashboard với mẫu của phút tương ứng. Dùng p95 toàn
+lượt trong JSON khi so hai lần chạy. Lưu JSON tải, CSV trình duyệt, JSON kết quả, cấu hình
+dashboard và CSV CloudWatch vào thư mục minh chứng cá nhân. Thử một lượt đồng điểm và lưu
+Top 10 mong đợi, Top 10 thực tế và ảnh trước/sau. Dọn tài nguyên thử riêng sau khi lấy đủ
+minh chứng, ghi lại những tài nguyên đã dọn hoặc giữ.
+
+Trong tuần 2, gửi từng yêu cầu ghi được 590/1.100 lượt trong 60 giây, có thêm 64 lượt sau
+hạn và 446 lượt chưa gửi. Website thấy 12/20 mẫu, p95 là 15,630 giây. Gửi theo nhóm giao dịch
+ghi được 1.100/1.100 lượt trong 57,504 giây, website thấy 20/20 mẫu, p95 là 2,223 giây.
+Dùng kết quả gửi theo nhóm làm mốc chính vì đạt mục tiêu thông lượng. [Số liệu tuần 2](../evidence/week-02/24110176-nong-van-cuong/s3-top10-full-load.json)
+
+Tham chiếu [cấu hình CloudWatch Dashboard](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Dashboard-Body-Structure.html).
+
+### Kết quả trên Lab của Cường ngày 21/12/2026
+
+Hai lượt dùng cùng cấu hình ở us-east-1, mỗi lượt 110 giao dịch, mỗi giao dịch 10 cập nhật
+trên tổng cộng 1.000 người chơi. Chrome mở trang bằng URL ký sẵn theo tên miền
+`<bucket>.s3.us-east-1.amazonaws.com` để khớp origin CORS. Với Boto3, đặt
+`endpoint_url="https://s3.us-east-1.amazonaws.com"` và dùng S3 virtual-hosted style khi ký.
+Trình duyệt và bộ gửi cùng chạy trên một máy. Độ tươi còn phụ thuộc chênh lệch đồng hồ
+giữa máy này và Lambda tạo `generatedAt`.
+
+| Lượt | Ghi trong 60 giây | Thời gian gửi | Mẫu | Timeout | p95 toàn lượt | Độ tươi cực đại |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2783f3d10623](../evidence/week-03/24110176-nong-van-cuong/run1-result.json) | 1.100 | 57,758 s | 20/20 | 0 | 1.999 ms | 832 ms |
+| [c54f237bf8af](../evidence/week-03/24110176-nong-van-cuong/run2-result.json) | 1.100 | 57,741 s | 20/20 | 0 | 2.433 ms | 1.265 ms |
+
+Mỗi lượt có 0 ghi lỗi, 0 ghi ngoài hạn và 0 chưa gửi. CloudWatch đếm 470 và 630 lượt
+ghi ở hai phút UTC liên tiếp cho từng RunId. Các biểu đồ p95 dùng thống kê từng phút
+của CloudWatch. [Biểu đồ lượt 1](../evidence/week-03/24110176-nong-van-cuong/run1-metrics.png)
+và [biểu đồ lượt 2](../evidence/week-03/24110176-nong-van-cuong/run2-metrics.png)
+ghép từ ảnh trả về bởi GetMetricWidgetImage.
+
+Các chỉ số AWS/Lambda theo tên hàm bao gồm hoạt động dọn dữ liệu và có chung phút
+11:19 UTC. Lambda ghi có Throttles, IteratorAge tối đa 104.288 ms và 205.546 ms
+trong hai cửa sổ, Errors bằng 0. Lambda quét lại Scores hiện tại khi xử lý batch nên
+website có thể thấy điểm mới trong khi luồng vẫn còn sự kiện cũ. Hai lượt đã dùng cùng
+prefix sau khi dọn dữ liệu, có thể còn tồn đọng sự kiện từ lượt trước.
+[CSV lượt 1](../evidence/week-03/24110176-nong-van-cuong/run1-cloudwatch.csv) ·
+[CSV lượt 2](../evidence/week-03/24110176-nong-van-cuong/run2-cloudwatch.csv)
+
+Sau khi dọn người chơi thử, hai lần đọc nhất quán cho thấy 1.020 bản ghi và Top 10
+khớp với GLOBAL và API. Bản Lambda ghi đang triển khai chuyển trường updatedAt thiếu
+thành 0 và giữ giá trị null nếu người chơi có trường này bằng null. Ca bảng rỗng tuần 3
+dùng DynamoDB mô phỏng. [Kiểm tra đồng điểm](../evidence/week-03/24110176-nong-van-cuong/tie-verification.json)
+· [Thử updatedAt](../evidence/week-03/24110176-nong-van-cuong/live-timestamps.json)
