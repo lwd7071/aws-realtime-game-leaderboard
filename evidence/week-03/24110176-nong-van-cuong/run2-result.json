@@ -1,0 +1,153 @@
+{
+  "runId": "c54f237bf8af",
+  "receivedWithinTimeout": 20,
+  "timeouts": 0,
+  "invalidClockSamples": 0,
+  "unsuccessfulProbes": 0,
+  "timeoutMs": 30000,
+  "samples": [
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-1",
+      "writeStartedAtMs": 1797851976379,
+      "observedAtMs": 1797851977173,
+      "latencyMs": 794,
+      "freshnessMs": 362
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-2",
+      "writeStartedAtMs": 1797851979542,
+      "observedAtMs": 1797851981195,
+      "latencyMs": 1653,
+      "freshnessMs": 547
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-3",
+      "writeStartedAtMs": 1797851982179,
+      "observedAtMs": 1797851983176,
+      "latencyMs": 997,
+      "freshnessMs": 345
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-4",
+      "writeStartedAtMs": 1797851985342,
+      "observedAtMs": 1797851986196,
+      "latencyMs": 854,
+      "freshnessMs": 345
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-5",
+      "writeStartedAtMs": 1797851987978,
+      "observedAtMs": 1797851989200,
+      "latencyMs": 1222,
+      "freshnessMs": 310
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-6",
+      "writeStartedAtMs": 1797851991142,
+      "observedAtMs": 1797851992197,
+      "latencyMs": 1055,
+      "freshnessMs": 548
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-7",
+      "writeStartedAtMs": 1797851993779,
+      "observedAtMs": 1797851995196,
+      "latencyMs": 1417,
+      "freshnessMs": 367
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-8",
+      "writeStartedAtMs": 1797851996942,
+      "observedAtMs": 1797851998171,
+      "latencyMs": 1229,
+      "freshnessMs": 761
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-9",
+      "writeStartedAtMs": 1797851999578,
+      "observedAtMs": 1797852001176,
+      "latencyMs": 1598,
+      "freshnessMs": 588
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-10",
+      "writeStartedAtMs": 1797852002742,
+      "observedAtMs": 1797852004176,
+      "latencyMs": 1434,
+      "freshnessMs": 969
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-11",
+      "writeStartedAtMs": 1797852005378,
+      "observedAtMs": 1797852006212,
+      "latencyMs": 834,
+      "freshnessMs": 403
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-12",
+      "writeStartedAtMs": 1797852008543,
+      "observedAtMs": 1797852010194,
+      "latencyMs": 1651,
+      "freshnessMs": 823
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-13",
+      "writeStartedAtMs": 1797852011178,
+      "observedAtMs": 1797852012224,
+      "latencyMs": 1046,
+      "freshnessMs": 395
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-14",
+      "writeStartedAtMs": 1797852014343,
+      "observedAtMs": 1797852015196,
+      "latencyMs": 853,
+      "freshnessMs": 347
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-15",
+      "writeStartedAtMs": 1797852016978,
+      "observedAtMs": 1797852018175,
+      "latencyMs": 1197,
+      "freshnessMs": 305
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-16",
+      "writeStartedAtMs": 1797852020142,
+      "observedAtMs": 1797852021175,
+      "latencyMs": 1033,
+      "freshnessMs": 288
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-17",
+      "writeStartedAtMs": 1797852022778,
+      "observedAtMs": 1797852025196,
+      "latencyMs": 2418,
+      "freshnessMs": 305
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-18",
+      "writeStartedAtMs": 1797852025942,
+      "observedAtMs": 1797852027194,
+      "latencyMs": 1252,
+      "freshnessMs": 267
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-19",
+      "writeStartedAtMs": 1797852028579,
+      "observedAtMs": 1797852031195,
+      "latencyMs": 2616,
+      "freshnessMs": 1265
+    },
+    {
+      "updateId": "load-w3-probe-c54f237bf8af-20",
+      "writeStartedAtMs": 1797852031742,
+      "observedAtMs": 1797852034175,
+      "latencyMs": 2433,
+      "freshnessMs": 267
+    }
+  ],
+  "p95Ms": 2433,
+  "clockNote": "Writer and browser use separate wall clocks. Negative differences are excluded.",
+  "publishedMetricDatums": 42
+}
