@@ -1,0 +1,10 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-28T14:03:45.002457+00:00",
+  "runId": "aa4277e3fc1f",
+  "uniqueEventUpdateIds": 1100,
+  "firstLogUtc": "2026-12-28 14:01:24.663000+00:00",
+  "lastLogUtc": "2026-12-28 14:03:27.363000+00:00",
+  "mappingState": "Enabled"
+}
