@@ -1,0 +1,191 @@
+{
+  "status": "VerifiedAfterRetry",
+  "attempts": [
+    {
+      "accountId": "975050045618",
+      "region": "us-east-1",
+      "startedAtUtc": "2026-12-28T06:01:49.315351+00:00",
+      "status": "Incomplete",
+      "before": {
+        "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+        "State": "Disabled",
+        "StateTransitionReason": "Unrecoverable error",
+        "LastProcessingResult": "PROBLEM: User: arn:aws:sts::975050045618:assumed-role/LabRole/[Lambda session ID redacted] is not authorized to perform: dynamodb:DescribeStream on resource: arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154 with an explicit deny in a service control policy: [organization policy ARN redacted]",
+        "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+        "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+        "BatchSize": 10,
+        "ParallelizationFactor": 1
+      },
+      "role": "arn:aws:iam::975050045618:role/LabRole",
+      "reservedConcurrency": 1,
+      "sns": {
+        "topic": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+        "confirmedEmails": 1,
+        "alarms": [
+          {
+            "metric": "Errors",
+            "state": "OK",
+            "routed": true
+          },
+          {
+            "metric": "IteratorAge",
+            "state": "INSUFFICIENT_DATA",
+            "routed": true
+          },
+          {
+            "metric": "Throttles",
+            "state": "OK",
+            "routed": true
+          }
+        ]
+      },
+      "enableRequestedAtUtc": "2026-12-28T06:01:49.965718+00:00",
+      "latestMapping": {
+        "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+        "State": "Enabled",
+        "StateTransitionReason": "User action",
+        "LastProcessingResult": "OK",
+        "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+        "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+        "BatchSize": 10,
+        "ParallelizationFactor": 1
+      },
+      "beforeWrite": {
+        "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+        "State": "Enabled",
+        "StateTransitionReason": "User action",
+        "LastProcessingResult": "OK",
+        "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+        "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+        "BatchSize": 10,
+        "ParallelizationFactor": 1
+      },
+      "writeAtUtc": "2026-12-28T06:02:48.177327+00:00",
+      "scores": {
+        "playerId": "week03-dong-6b72e3046008",
+        "playerName": "Week 3 smoke test",
+        "score": 257,
+        "updateId": "week04-dong-89bf6b6cb24d",
+        "updatedAt": 1798437768167
+      },
+      "error": "Update did not appear in GLOBAL",
+      "finishedAtUtc": "2026-12-28T06:04:38.321050+00:00"
+    },
+    {
+      "accountId": "975050045618",
+      "region": "us-east-1",
+      "startedAtUtc": "2026-12-28T06:04:54.462427+00:00",
+      "status": "Verified",
+      "before": {
+        "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+        "State": "Enabled",
+        "StateTransitionReason": "User action",
+        "LastProcessingResult": "OK",
+        "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+        "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+        "BatchSize": 10,
+        "ParallelizationFactor": 1
+      },
+      "role": "arn:aws:iam::975050045618:role/LabRole",
+      "reservedConcurrency": 1,
+      "sns": {
+        "topic": "arn:aws:sns:us-east-1:975050045618:game-leaderboard-update-leaderboard-alarms",
+        "confirmedEmails": 1,
+        "alarms": [
+          {
+            "metric": "Errors",
+            "state": "OK",
+            "routed": true
+          },
+          {
+            "metric": "IteratorAge",
+            "state": "INSUFFICIENT_DATA",
+            "routed": true
+          },
+          {
+            "metric": "Throttles",
+            "state": "OK",
+            "routed": true
+          }
+        ]
+      },
+      "latestMapping": {
+        "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+        "State": "Enabled",
+        "StateTransitionReason": "User action",
+        "LastProcessingResult": "OK",
+        "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+        "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+        "BatchSize": 10,
+        "ParallelizationFactor": 1
+      },
+      "beforeWrite": {
+        "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+        "State": "Enabled",
+        "StateTransitionReason": "User action",
+        "LastProcessingResult": "OK",
+        "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+        "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+        "BatchSize": 10,
+        "ParallelizationFactor": 1
+      },
+      "writeAtUtc": "2026-12-28T06:04:55.313674+00:00",
+      "scores": {
+        "playerId": "week03-dong-6b72e3046008",
+        "playerName": "Week 3 smoke test",
+        "score": 258,
+        "updateId": "week04-dong-5facede9d983",
+        "updatedAt": 1798437895304
+      },
+      "global": {
+        "leaderboardId": "GLOBAL",
+        "generatedAt": 1798437896503,
+        "entry": {
+          "playerId": "week03-dong-6b72e3046008",
+          "playerName": "Week 3 smoke test",
+          "rank": 1,
+          "score": 258,
+          "updateId": "week04-dong-5facede9d983",
+          "updatedAt": 1798437895304
+        }
+      },
+      "cloudWatch": {
+        "timestamp": 1798437896563,
+        "event": {
+          "requestId": "29e9479c-5692-4599-9ab8-f98b85d67027",
+          "recordCount": 2,
+          "eventCounts": {
+            "MODIFY": 2
+          },
+          "status": "updated",
+          "topCount": 10,
+          "topUpdateIds": [
+            "week04-dong-5facede9d983",
+            "week03-dong-6c4ddea148cc",
+            "week03-dong-93e9446266f0",
+            "week02-stream-1797386171744",
+            "write-1796890388930",
+            "week02-rank-1797388482230-09-update-3",
+            "week02-rank-1797388482230-01-insert",
+            "week02-rank-1797388482230-02-insert",
+            "week02-rank-1797388482230-03-insert",
+            "week02-rank-1797388482230-04-insert"
+          ],
+          "generatedAt": 1798437896503,
+          "durationMs": 336.39
+        }
+      },
+      "after": {
+        "UUID": "f30211f2-d430-49cc-9141-d25f9447dbb6",
+        "State": "Enabled",
+        "StateTransitionReason": "User action",
+        "LastProcessingResult": "OK",
+        "EventSourceArn": "arn:aws:dynamodb:us-east-1:975050045618:table/Scores/stream/2026-12-10T08:07:42.154",
+        "FunctionArn": "arn:aws:lambda:us-east-1:975050045618:function:update-leaderboard",
+        "BatchSize": 10,
+        "ParallelizationFactor": 1
+      },
+      "finishedAtUtc": "2026-12-28T06:05:05.939976+00:00"
+    }
+  ]
+}
