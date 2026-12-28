@@ -1,0 +1,44 @@
+{
+  "testedAtUtc": "2026-12-28T13:24:09.683204+00:00",
+  "region": "us-east-1",
+  "api": "https://qvfmadnwk3.execute-api.us-east-1.amazonaws.com/leaderboard",
+  "website": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com/index.html",
+  "get": {
+    "status": 500,
+    "allowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+    "methods": null,
+    "requestId": null,
+    "date": "Mon, 28 Dec 2026 13:24:11 GMT",
+    "body": {
+      "message": "Internal Server Error"
+    }
+  },
+  "preflight": {
+    "status": 204,
+    "allowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+    "methods": "GET",
+    "requestId": null,
+    "date": "Mon, 28 Dec 2026 13:24:11 GMT"
+  },
+  "otherOrigin": {
+    "status": 204,
+    "allowOrigin": null,
+    "methods": null,
+    "requestId": null,
+    "date": "Mon, 28 Dec 2026 13:24:12 GMT"
+  },
+  "anonymous": {
+    "status": 403,
+    "allowOrigin": null,
+    "methods": null,
+    "requestId": "EXAPY9TACZDR4HCA",
+    "date": "Mon, 28 Dec 2026 13:24:13 GMT"
+  },
+  "checks": {
+    "top10": false,
+    "getCors": true,
+    "preflight": true,
+    "otherOriginDenied": true,
+    "anonymousDenied": true
+  }
+}
