@@ -1,0 +1,28 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-28T13:59:33.603638+00:00",
+  "runId": "c15bfeaf8cae",
+  "streamIds": 1100,
+  "lambdaLoggedIds": 400,
+  "byShard": [
+    {
+      "stream": 256,
+      "logged": 99
+    },
+    {
+      "stream": 277,
+      "logged": 86
+    },
+    {
+      "stream": 285,
+      "logged": 104
+    },
+    {
+      "stream": 282,
+      "logged": 111
+    }
+  ],
+  "lastLogUtc": "2026-12-28 13:54:38.522000+00:00",
+  "mappingState": "Enabled"
+}
