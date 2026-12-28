@@ -1,0 +1,118 @@
+{
+  "runId": "aa4277e3fc1f",
+  "receivedWithinTimeout": 15,
+  "timeouts": 0,
+  "invalidClockSamples": 5,
+  "unsuccessfulProbes": 0,
+  "timeoutMs": 30000,
+  "samples": [
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-1",
+      "writeStartedAtMs": 1798466479627,
+      "observedAtMs": 1798466485288,
+      "latencyMs": 5661,
+      "freshnessMs": 31
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-2",
+      "writeStartedAtMs": 1798466482791,
+      "observedAtMs": 1798466487329,
+      "latencyMs": 4538,
+      "freshnessMs": 290
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-4",
+      "writeStartedAtMs": 1798466488591,
+      "observedAtMs": 1798466490283,
+      "latencyMs": 1692,
+      "freshnessMs": 124
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-5",
+      "writeStartedAtMs": 1798466491226,
+      "observedAtMs": 1798466493285,
+      "latencyMs": 2059,
+      "freshnessMs": 307
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-7",
+      "writeStartedAtMs": 1798466497027,
+      "observedAtMs": 1798466498284,
+      "latencyMs": 1257,
+      "freshnessMs": 126
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-8",
+      "writeStartedAtMs": 1798466500190,
+      "observedAtMs": 1798466502283,
+      "latencyMs": 2093,
+      "freshnessMs": 587
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-9",
+      "writeStartedAtMs": 1798466502826,
+      "observedAtMs": 1798466504288,
+      "latencyMs": 1462,
+      "freshnessMs": 72
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-10",
+      "writeStartedAtMs": 1798466505990,
+      "observedAtMs": 1798466508283,
+      "latencyMs": 2293,
+      "freshnessMs": 564
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-11",
+      "writeStartedAtMs": 1798466508626,
+      "observedAtMs": 1798466510282,
+      "latencyMs": 1656,
+      "freshnessMs": 83
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-13",
+      "writeStartedAtMs": 1798466514426,
+      "observedAtMs": 1798466516319,
+      "latencyMs": 1893,
+      "freshnessMs": 280
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-14",
+      "writeStartedAtMs": 1798466517591,
+      "observedAtMs": 1798466519283,
+      "latencyMs": 1692,
+      "freshnessMs": 85
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-17",
+      "writeStartedAtMs": 1798466526027,
+      "observedAtMs": 1798466527283,
+      "latencyMs": 1256,
+      "freshnessMs": 65
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-18",
+      "writeStartedAtMs": 1798466529190,
+      "observedAtMs": 1798466531269,
+      "latencyMs": 2079,
+      "freshnessMs": 213
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-19",
+      "writeStartedAtMs": 1798466531827,
+      "observedAtMs": 1798466533285,
+      "latencyMs": 1458,
+      "freshnessMs": 227
+    },
+    {
+      "updateId": "load-w4-probe-aa4277e3fc1f-20",
+      "writeStartedAtMs": 1798466534990,
+      "observedAtMs": 1798466536284,
+      "latencyMs": 1294,
+      "freshnessMs": 227
+    }
+  ],
+  "p95Ms": 5661,
+  "clockNote": "Writer and browser use separate wall clocks. Negative differences are excluded.",
+  "publishedMetricDatums": 32
+}
