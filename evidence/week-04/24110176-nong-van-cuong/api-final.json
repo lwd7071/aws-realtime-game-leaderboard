@@ -1,0 +1,131 @@
+{
+  "testedAtUtc": "2026-12-28T14:04:38.055568+00:00",
+  "region": "us-east-1",
+  "api": "https://qvfmadnwk3.execute-api.us-east-1.amazonaws.com/leaderboard",
+  "website": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com/week-02/top10.html",
+  "get": {
+    "status": 200,
+    "allowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+    "methods": null,
+    "requestId": "JGXiuiQiIAMETTA=",
+    "date": "Mon, 28 Dec 2026 14:04:39 GMT",
+    "body": {
+      "topPlayers": [
+        {
+          "rank": 1,
+          "playerId": "W2-CUONG-SIM-1000",
+          "playerName": "Simulated Player 1000",
+          "score": 30019,
+          "updatedAt": 1797403133733,
+          "updateId": "load-w2-probe-1ff7bbc2021b-20"
+        },
+        {
+          "rank": 2,
+          "playerId": "W2-CUONG-SIM-0999",
+          "playerName": "Simulated Player 0999",
+          "score": 30018,
+          "updatedAt": 1797403715803,
+          "updateId": "w2-restore-3f9213f6cf634b3ca8837f4e68d344e6"
+        },
+        {
+          "rank": 3,
+          "playerId": "W2-CUONG-SIM-0998",
+          "playerName": "Simulated Player 0998",
+          "score": 30017,
+          "updatedAt": 1797403127933,
+          "updateId": "load-w2-probe-1ff7bbc2021b-18"
+        },
+        {
+          "rank": 4,
+          "playerId": "W2-CUONG-SIM-0997",
+          "playerName": "Simulated Player 0997",
+          "score": 30016,
+          "updatedAt": 1797403124769,
+          "updateId": "load-w2-probe-1ff7bbc2021b-17"
+        },
+        {
+          "rank": 5,
+          "playerId": "W2-CUONG-SIM-0996",
+          "playerName": "Simulated Player 0996",
+          "score": 30015,
+          "updatedAt": 1797403122133,
+          "updateId": "load-w2-probe-1ff7bbc2021b-16"
+        },
+        {
+          "rank": 6,
+          "playerId": "W2-CUONG-SIM-0995",
+          "playerName": "Simulated Player 0995",
+          "score": 30014,
+          "updatedAt": 1797403118969,
+          "updateId": "load-w2-probe-1ff7bbc2021b-15"
+        },
+        {
+          "rank": 7,
+          "playerId": "W2-CUONG-SIM-0994",
+          "playerName": "Simulated Player 0994",
+          "score": 30013,
+          "updatedAt": 1797403116333,
+          "updateId": "load-w2-probe-1ff7bbc2021b-14"
+        },
+        {
+          "rank": 8,
+          "playerId": "W2-CUONG-SIM-0993",
+          "playerName": "Simulated Player 0993",
+          "score": 30012,
+          "updatedAt": 1797403113169,
+          "updateId": "load-w2-probe-1ff7bbc2021b-13"
+        },
+        {
+          "rank": 9,
+          "playerId": "W2-CUONG-SIM-0992",
+          "playerName": "Simulated Player 0992",
+          "score": 30011,
+          "updatedAt": 1797403110533,
+          "updateId": "load-w2-probe-1ff7bbc2021b-12"
+        },
+        {
+          "rank": 10,
+          "playerId": "W2-CUONG-SIM-0991",
+          "playerName": "Simulated Player 0991",
+          "score": 30010,
+          "updatedAt": 1797403107369,
+          "updateId": "load-w2-probe-1ff7bbc2021b-11"
+        }
+      ],
+      "generatedAt": 1798466679081
+    }
+  },
+  "preflight": {
+    "status": 204,
+    "allowOrigin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+    "methods": "GET",
+    "requestId": "JGXi2idBIAMESDg=",
+    "date": "Mon, 28 Dec 2026 14:04:40 GMT"
+  },
+  "otherOrigin": {
+    "status": 204,
+    "allowOrigin": null,
+    "methods": null,
+    "requestId": "JGXi9gwDIAMEaLQ=",
+    "date": "Mon, 28 Dec 2026 14:04:40 GMT"
+  },
+  "anonymous": {
+    "status": 403,
+    "allowOrigin": null,
+    "methods": null,
+    "requestId": "2BYZ26Q97DPA1J81",
+    "date": "Mon, 28 Dec 2026 14:04:41 GMT"
+  },
+  "checks": {
+    "top10": true,
+    "getCors": true,
+    "preflight": true,
+    "otherOriginDenied": true,
+    "anonymousDenied": true
+  },
+  "accountId": "992382616879",
+  "allowedS3Origin": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com",
+  "testedOtherOrigin": "https://example.invalid",
+  "restoredInitialPlayers": true,
+  "mapping": "Enabled"
+}
