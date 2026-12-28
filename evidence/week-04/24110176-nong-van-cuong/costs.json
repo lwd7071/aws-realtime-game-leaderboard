@@ -1,0 +1,20 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-28T13:52:50.608276+00:00",
+  "periodEndExclusive": "2026-12-29",
+  "periodStart": "2026-12-01",
+  "metric": "NetUnblendedCost",
+  "estimated": true,
+  "costs": {
+    "Amazon API Gateway": {
+      "Amount": "0.005742",
+      "Unit": "USD"
+    },
+    "Amazon Simple Storage Service": {
+      "Amount": "0.0000603067",
+      "Unit": "USD"
+    }
+  },
+  "scope": "Lab account, all regions. Null means no service row returned."
+}
