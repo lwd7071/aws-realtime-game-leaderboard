@@ -11,12 +11,12 @@ import boto3
 CUSTOM = "GameLeaderboard/Week3"
 
 
-def metric_definitions(run_id, reader, writer):
+def metric_definitions(run_id, reader, writer, namespace=CUSTOM):
     definitions = [
-        ("writes", CUSTOM, "SuccessfulWrites", "RunId", run_id, "Sum"),
-        ("latency", CUSTOM, "WebsiteLatency", "RunId", run_id, "p95"),
-        ("samples", CUSTOM, "WebsiteLatency", "RunId", run_id, "SampleCount"),
-        ("freshness", CUSTOM, "Top10Freshness", "RunId", run_id, "Maximum"),
+        ("writes", namespace, "SuccessfulWrites", "RunId", run_id, "Sum"),
+        ("latency", namespace, "WebsiteLatency", "RunId", run_id, "p95"),
+        ("samples", namespace, "WebsiteLatency", "RunId", run_id, "SampleCount"),
+        ("freshness", namespace, "Top10Freshness", "RunId", run_id, "Maximum"),
         ("iterator", "AWS/Lambda", "IteratorAge", "FunctionName", writer, "Maximum"),
     ]
     for label, function in (("reader", reader), ("writer", writer)):
@@ -80,7 +80,7 @@ def export_data(cloudwatch, definitions, start, end, output):
                                   ScanBy="TimestampAscending"):
         for result in page["MetricDataResults"]:
             for point, value in zip(result["Timestamps"], result["Values"]):
-                csv_output.writerow([result["Id"], point.isoformat(), value, result["StatusCode"]])
+                csv_output.writerow([result["Id"], point.astimezone(timezone.utc).isoformat(), value, result["StatusCode"]])
             if not result["Timestamps"]:
                 csv_output.writerow([result["Id"], "", "", result["StatusCode"]])
 
@@ -96,7 +96,8 @@ def main():
     if args.tail_seconds < 0:
         parser.error("--tail-seconds must be nonnegative")
     report = json.loads(args.report.read_text(encoding="utf-8"))
-    definitions = metric_definitions(report["runId"], args.reader, args.writer)
+    definitions = metric_definitions(report["runId"], args.reader, args.writer,
+                                     f"GameLeaderboard/Week{report.get('week', 3)}")
     start, end = time_range(report, args.tail_seconds)
     if args.export_csv:
         session = boto3.Session(region_name=report["region"])

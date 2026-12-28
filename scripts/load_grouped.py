@@ -32,11 +32,11 @@ def make_batches(args, run_id):
                 player = background % background_players + 1
                 background += 1
                 score = random.randrange(10_001)
-                update_id = f"load-w3-bg-{run_id}-{background}"
+                update_id = f"load-w{args.week}-bg-{run_id}-{background}"
             else:
                 player = background_players + probe + 1
                 score = args.probe_score + probe
-                update_id = f"load-w3-probe-{run_id}-{probe + 1}"
+                update_id = f"load-w{args.week}-probe-{run_id}-{probe + 1}"
             batch.append({
                 "playerId": f"{args.player_prefix}-{player:04d}",
                 "playerName": f"Simulated Player {player:04d}",
@@ -102,7 +102,7 @@ def run(db, args, account):
     within = sum(row["acknowledgedWithinWindow"] for row in successes)
     per_minute = Counter((row["writeAcknowledgedAtMs"] // 60_000) * 60_000 for row in successes)
     return {
-        "runId": run_id, "accountId": account, "region": args.region,
+        "week": args.week, "runId": run_id, "accountId": account, "region": args.region,
         "table": args.table, "method": "TransactWriteItems", "playerPrefix": args.player_prefix,
         "startedAtUtc": started_at.isoformat(), "endedAtUtc": datetime.now(timezone.utc).isoformat(),
         "elapsedSeconds": round(time.monotonic() - start, 3), "windowSeconds": args.window,
@@ -120,6 +120,7 @@ def run(db, args, account):
 
 def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--week", type=int, choices=(3, 4), default=3)
     parser.add_argument("--region", default="us-east-1")
     parser.add_argument("--table", default="Scores")
     parser.add_argument("--account", required=True, help="expected Learner Lab account")

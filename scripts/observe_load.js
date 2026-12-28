@@ -13,7 +13,7 @@
     const generatedAtMs = Date.parse(generated.dateTime);
     for (const row of body.querySelectorAll('[data-update-id]')) {
       const id = row.dataset.updateId;
-      if (id.startsWith('load-w3-probe-') && !samples.has(id)) {
+      if (/^load-w[34]-probe-/.test(id) && !samples.has(id)) {
         samples.set(id, {
           updateId: id,
           observedAtMs,

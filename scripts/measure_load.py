@@ -8,8 +8,6 @@ from pathlib import Path
 
 import boto3
 
-NAMESPACE = "GameLeaderboard/Week3"
-
 
 def timestamp(ms):
     return datetime.fromtimestamp(ms / 1000, tz=timezone.utc)
@@ -76,7 +74,8 @@ def publish(session, report, analysis):
     if metrics:
         cloudwatch = session.client("cloudwatch")
         for offset in range(0, len(metrics), 100):
-            cloudwatch.put_metric_data(Namespace=NAMESPACE, MetricData=metrics[offset:offset + 100])
+            cloudwatch.put_metric_data(Namespace=f"GameLeaderboard/Week{report.get('week', 3)}",
+                                       MetricData=metrics[offset:offset + 100])
     return len(metrics)
 
 
