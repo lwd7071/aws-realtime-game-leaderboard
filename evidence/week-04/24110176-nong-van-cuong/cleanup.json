@@ -1,0 +1,14 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-28T14:04:01.321902+00:00",
+  "startedAtUtc": "2026-12-28T14:03:56.599979+00:00",
+  "runIds": [
+    "c15bfeaf8cae",
+    "aa4277e3fc1f"
+  ],
+  "removed": 1000,
+  "remaining": 0,
+  "prefix": "W4-CUONG-28DEC",
+  "rowsAfter": 1020
+}

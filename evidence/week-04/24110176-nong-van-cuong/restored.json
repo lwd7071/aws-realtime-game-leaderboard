@@ -1,0 +1,61 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-28T14:04:04.663114+00:00",
+  "scoreCount": 1020,
+  "globalMatch": true,
+  "apiMatch": true,
+  "expectedTop10": [
+    {
+      "playerId": "W2-CUONG-SIM-1000",
+      "score": 30019,
+      "updateId": "load-w2-probe-1ff7bbc2021b-20"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0999",
+      "score": 30018,
+      "updateId": "w2-restore-3f9213f6cf634b3ca8837f4e68d344e6"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0998",
+      "score": 30017,
+      "updateId": "load-w2-probe-1ff7bbc2021b-18"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0997",
+      "score": 30016,
+      "updateId": "load-w2-probe-1ff7bbc2021b-17"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0996",
+      "score": 30015,
+      "updateId": "load-w2-probe-1ff7bbc2021b-16"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0995",
+      "score": 30014,
+      "updateId": "load-w2-probe-1ff7bbc2021b-15"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0994",
+      "score": 30013,
+      "updateId": "load-w2-probe-1ff7bbc2021b-14"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0993",
+      "score": 30012,
+      "updateId": "load-w2-probe-1ff7bbc2021b-13"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0992",
+      "score": 30011,
+      "updateId": "load-w2-probe-1ff7bbc2021b-12"
+    },
+    {
+      "playerId": "W2-CUONG-SIM-0991",
+      "score": 30010,
+      "updateId": "load-w2-probe-1ff7bbc2021b-11"
+    }
+  ],
+  "generatedAt": 1798466644919
+}
