@@ -136,3 +136,64 @@ khớp với GLOBAL và API. Bản Lambda ghi đang triển khai chuyển trư�
 thành 0 và giữ giá trị null nếu người chơi có trường này bằng null. Ca bảng rỗng tuần 3
 dùng DynamoDB mô phỏng. [Kiểm tra đồng điểm](../evidence/week-03/24110176-nong-van-cuong/tie-verification.json)
 · [Thử updatedAt](../evidence/week-03/24110176-nong-van-cuong/live-timestamps.json)
+
+## Kiểm thử tuần 4 trên Lab Cường
+
+Cần Python 3.11 trở lên, boto3, Playwright và Chrome. Chạy từ thư mục gốc. Dùng
+`python scripts/check_leaderboard_browser.py` để kiểm tra phục hồi sau HTTP 500 bằng
+phản hồi mô phỏng. Chạy `python -m unittest discover -s scripts` để kiểm tra bộ đối chiếu.
+
+### Chuẩn bị và đo
+
+- Kiểm tra tài khoản, Region, trạng thái trigger, API trả 200, CORS và URL S3 ký sẵn.
+  Chỉ bắt đầu khi website hiện Top 10 và stream đã xử lý xong dữ liệu trước đó.
+- Mỗi lượt mở một trang mới. Cài `scripts/observe_load.js` trong console trước khi gửi.
+  Dùng prefix thử mới, kiểm tra chưa có bản ghi trùng. Chọn điểm mẫu cao hơn điểm
+  lớn nhất hiện có. Nếu giữ cùng tập người chơi qua hai lượt, tăng điểm mẫu lượt 2
+  để mẫu mới vẫn xuất hiện trong Top 10. Không dọn dữ liệu giữa hai lượt.
+- Chạy các lệnh sau trong Bash với ACCOUNT, PREFIX và PROBE_SCORE đã xác định.
+  Đặt N bằng 1 hoặc 2. Thư mục OUT cần có sẵn.
+
+```bash
+OUT=evidence/week-04/24110176-nong-van-cuong
+RUN="$OUT/run$N"
+python scripts/load_grouped.py --week 4 --account "$ACCOUNT" --player-prefix "$PREFIX" \
+  --probe-score "$PROBE_SCORE" --players 1000 --updates 1100 --samples 20 --window 60 \
+  --output "$RUN-load.json"
+```
+
+Chờ thêm 30 giây sau khi bộ gửi kết thúc. Gọi `window.exportWeek3Samples()` trong
+console, lưu CSV thành `run1-browser.csv` hoặc `run2-browser.csv` trong OUT. Tên hàm
+giữ tương thích tuần 3. Đối chiếu với RunId trước khi phát chỉ số, chỉ phát một lần.
+
+```bash
+python scripts/measure_load.py "$RUN-load.json" "$RUN-browser.csv" --publish > "$RUN-result.json"
+python infra/week3_dashboard.py "$RUN-load.json" --reader get-leaderboard \
+  --writer update-leaderboard > "$RUN-dashboard.json"
+ID=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["runId"])' "$RUN-load.json")
+aws cloudwatch put-dashboard --region us-east-1 --dashboard-name "GameLeaderboard-W4-$ID" \
+  --dashboard-body "file://$RUN-dashboard.json"
+python infra/week3_dashboard.py "$RUN-load.json" --reader get-leaderboard \
+  --writer update-leaderboard --export-csv > "$RUN-cloudwatch.csv"
+```
+
+Đợi CloudWatch có số liệu rồi xuất lại CSV nếu còn thiếu. Lưu ảnh Dashboard đúng
+RunId. Chờ qua mốc end của dashboard lượt 1 và kiểm tra Lambda không còn xử lý
+tồn đọng trước khi bắt đầu lượt 2. Các chỉ số AWS/Lambda theo tên hàm có thể gồm
+hoạt động khác trong cùng phút.
+
+### Chốt kết quả
+
+Sau mốc end lượt 2, ghi giờ UTC bắt đầu dọn. Chỉ xóa người chơi của hai lượt thử
+sau khi kiểm tra prefix và updateId. Lưu `cleanup.json` gồm `startedAtUtc` theo ISO 8601
+có múi giờ, `runIds` chứa hai mã lượt và `remaining` là số bản ghi thử còn lại sau khi đếm.
+Giữ hạ tầng cho demo.
+
+```bash
+python scripts/check_week4.py "$OUT"
+python scripts/lab_costs.py --account "$ACCOUNT"
+```
+
+Dùng số ghi xác nhận trong 60 giây để đánh giá mục tiêu. CloudWatch đếm cả ghi
+thành công trễ. Khi thiếu dữ liệu Cost Explorer, giữ trạng thái chưa xác định.
+Chi phí là số liệu tháng hiện hành của tài khoản trên mọi Region.
