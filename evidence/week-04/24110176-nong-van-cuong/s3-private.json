@@ -1,0 +1,23 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-28T13:53:17.582925+00:00",
+  "url": "https://game-leaderboard-24110176-1796831731.s3.us-east-1.amazonaws.com/week-02/top10.html",
+  "block": {
+    "BlockPublicAcls": true,
+    "IgnorePublicAcls": true,
+    "BlockPublicPolicy": true,
+    "RestrictPublicBuckets": true
+  },
+  "anonymous": {
+    "status": 403,
+    "requestId": "EHA5N5SE12KBHR4V",
+    "bytes": 263
+  },
+  "signed": {
+    "status": 200,
+    "requestId": "EP5CFF50MHAYMAJM",
+    "bytes": 6644
+  },
+  "apiId": "qvfmadnwk3"
+}
