@@ -1,0 +1,20 @@
+{
+  "accountId": "992382616879",
+  "region": "us-east-1",
+  "checkedAtUtc": "2026-12-28T13:52:33.068497+00:00",
+  "before": {
+    "UUID": "7b26bc6c-b3cf-4672-a889-fd88eaca7946",
+    "State": "Disabled",
+    "StateTransitionReason": "Unrecoverable error",
+    "BatchSize": 10,
+    "EventSourceArn": "arn:aws:dynamodb:us-east-1:992382616879:table/Scores/stream/2026-12-10T09:11:06.642"
+  },
+  "lastFailure": "DescribeStream explicitly denied",
+  "after": {
+    "UUID": "7b26bc6c-b3cf-4672-a889-fd88eaca7946",
+    "State": "Enabled",
+    "StateTransitionReason": "User action",
+    "BatchSize": 10,
+    "EventSourceArn": "arn:aws:dynamodb:us-east-1:992382616879:table/Scores/stream/2026-12-10T09:11:06.642"
+  }
+}
