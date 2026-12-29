@@ -1,18 +1,20 @@
 # Đối chiếu alarm và kết quả phục hồi
 
-## Ngưỡng alarm
+## Ngưỡng alarm và số liệu tải tuần 4
 
-Đối chiếu cấu hình trên Lab Đông với hai lượt tải đã có trên Lab Cường. Mỗi ô ghi ba điểm dữ liệu 60 giây của Lambda cập nhật Top 10.
+Áp cấu hình alarm của Lab Đông lên số liệu Lambda cập nhật Top 10 của Lab Cường. Hai lượt có cửa sổ CloudWatch tách biệt và kết thúc trước lúc dọn dữ liệu. Mỗi giá trị là một kỳ 60 giây, theo thứ tự thời gian trong CSV. “Thiếu” là kỳ CSV không có điểm dữ liệu.
 
-| Chỉ số | Ngưỡng trên Lab Đông | Lượt 2783f3d10623 | Lượt c54f237bf8af |
-| --- | --- | --- | --- |
-| Errors | Tổng từ 1 trong 1 kỳ | 0, 0, 0 | 0, 0, 0 |
-| Throttles | Tổng từ 1 trong 1 kỳ | 80, 59, 78 | 78, 43, 85 |
-| IteratorAge | Cực đại trên 5.000 ms ở 2 trong 3 kỳ | 16.486, 51.719, 104.288 ms | 104.288, 152.574, 205.546 ms |
+| Chỉ số | Ngưỡng trên Lab Đông | Lượt 1 c15bfeaf8cae | Lượt 2 aa4277e3fc1f | Đối chiếu |
+| --- | --- | --- | --- | --- |
+| Errors | Tổng từ 1 trong 1 kỳ | thiếu, 0, 0 | 0, 0 | thiếu, 0, 0 | 0, 0 | Các điểm quan sát đều bằng 0 |
+| Throttles | Tổng từ 1 trong 1 kỳ | thiếu, 43, 8 | 71, 19 | thiếu, 43, 8 | 71, 19 | Cả hai lượt có 2 kỳ vượt ngưỡng, tổng lần lượt 51 và 90 |
+| IteratorAge | Cực đại trên 5.000 ms ở 2 trong 3 kỳ | thiếu, 29.280, 60.851 | 31.546, 63.974 | thiếu, 29.280, 60.851 | 31.546, 63.974 | Cả hai lượt có 2 kỳ vượt ngưỡng trong cửa sổ 3 kỳ tương ứng |
 
-Nếu áp cấu hình của Đông vào các điểm trên, Throttles và IteratorAge đều vượt ngưỡng ở cả hai cửa sổ. Đây là đối chiếu giữa hai Lab. Hai cửa sổ có một phút trùng và bao gồm lúc dọn dữ liệu. Giữ cấu hình trước khi có dữ liệu từ hai lượt tuần 4 tách riêng thời gian tải và dọn. Khi đọc lại kết quả, đối chiếu IteratorAge với p95 website và số mẫu, cùng Throttles với số lượt gọi Lambda.
+Lượt 2 chỉ xuất 2 kỳ trong khung đo. Cả hai kỳ đều vượt ngưỡng IteratorAge, đủ 2 điểm để đối chiếu tiêu chí 2/3. Kỳ thứ ba nằm ngoài phần CSV, nên bảng chỉ kết luận theo các điểm đã quan sát. Errors và Throttles dùng `notBreaching` khi thiếu dữ liệu, IteratorAge dùng `missing`.
 
-[Cấu hình alarm](../../week-03/24110202-luong-viet-vi-dong/03-alarms-sns.json) · [CSV lượt 1](../../week-03/24110176-nong-van-cuong/run1-cloudwatch.csv) · [CSV lượt 2](../../week-03/24110176-nong-van-cuong/run2-cloudwatch.csv)
+Kết quả cho thấy ngưỡng hiện tại nhận diện được throttling và độ trễ Streams trong hai lượt tải. Đây là đối chiếu giữa hai Lab, nên kết quả chỉ phản ánh mức vượt ngưỡng, chưa xác nhận alarm trên Lab Đông chuyển trạng thái hoặc gửi SNS trong các lượt đó. Giữ các ngưỡng hiện tại trong đề xuất, ưu tiên kiểm tra concurrency của Lambda và độ trễ Streams khi chạy lại.
+
+[Cấu hình alarm của Đông](https://github.com/lwd7071/aws-realtime-game-leaderboard/blob/3ee02b040ebeae22c6015ffc63ef17d8be3e5a93/evidence/week-03/24110202-luong-viet-vi-dong/10-live-alarms-sns.json) · [CSV lượt 1](https://github.com/lwd7071/aws-realtime-game-leaderboard/blob/a098f10ab1ad5836284647c1c634d289fa31b030/evidence/week-04/24110176-nong-van-cuong/run1-cloudwatch.csv) · [CSV lượt 2](https://github.com/lwd7071/aws-realtime-game-leaderboard/blob/ca091b607c838cc55f5685b81c65e39fe5f4c098/evidence/week-04/24110176-nong-van-cuong/run2-cloudwatch.csv) · [Mốc dọn dữ liệu](https://github.com/lwd7071/aws-realtime-game-leaderboard/blob/c8267c968becb3d7a9941a7e96a4cb6c72c795f3/evidence/week-04/24110176-nong-van-cuong/cleanup.json)
 
 ## Phục hồi Scores bằng PITR
 
