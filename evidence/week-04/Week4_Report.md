@@ -82,4 +82,4 @@ Hai Lambda ghi nhận 0 Errors trong khung đo. Cường loại 4 mẫu ở lư�
 
 https://drive.google.com/file/d/1UiwSGv3fySuy_WSM-wxYeC5tGBZnxRPY/view?usp=drive_link
 
-[Báo cáo tổng hợp cuối kỳ (DOCX)](https://github.com/lwd7071/aws-realtime-game-leaderboard/blob/6565306b0acdd9ec4f0a7796119faee10c29d9cf/evidence/week-04/B%C3%81O%20C%C3%81O%20T%E1%BB%94NG%20H%E1%BB%A2P.docx)
+[Báo cáo tổng hợp cuối kỳ (DOCX)](https://github.com/lwd7071/aws-realtime-game-leaderboard/blob/14a23c8baa6ebe26f4d319c246cce67c147e75df/evidence/week-04/B%C3%81O%20C%C3%81O%20T%E1%BB%94NG%20H%E1%BB%A2P.docx)
